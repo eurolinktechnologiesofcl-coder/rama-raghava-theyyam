@@ -38,8 +38,8 @@ export function HomePage() {
   return (
     <>
       <PageMeta
-        title="Ragha Varama — Theyyams of Tulunadu | Rama Kalepadi"
-        description="Ragha Varama — Traditional Theyyam & Deyyom ritual performer Rama Kalepadi from Rama Nilayam, Sulliya, Tulu Nadu and North Malabar."
+        title="Raghava Rama — Theyyams of Tulunadu | Rama Kalepadi"
+        description="Raghava Rama — Traditional Theyyam & Deyyom ritual performer Rama Kalepadi from Rama Nilayam, Sulliya, Tulu Nadu and North Malabar."
       />
 
       {/* 1. FULL-SECTION FIRE HERO SLIDER */}
@@ -299,7 +299,7 @@ export function HomePage() {
                   to="/contact"
                   className="group inline-flex items-center gap-3 px-8 py-4 bg-[#D9381E] hover:bg-[#A6220E] text-[#FDF4E7] text-xs uppercase tracking-[0.24em] shadow-[0_8px_28px_rgba(217,56,30,0.4)] transition-colors duration-300"
                 >
-                  <span>Contact Rama Kalepadi</span>
+                  <span>Contact Raghava Rama</span>
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
               </div>

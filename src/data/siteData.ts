@@ -3,7 +3,7 @@
  */
 
 export const SITE_META = {
-  brandTitle: 'Ragha Varama',
+  brandTitle: 'Raghava Rama',
   brandSubtitle: 'Theyyam of Tulu Nadu & North Malabar',
   heroHeading: 'Theyyams of Tulunadu',
   heroSubheading:
@@ -12,7 +12,7 @@ export const SITE_META = {
 
 export const ADDRESS_HIGHLIGHT = {
   label: 'Address',
-  name: 'Rama Kalepadi',
+  name: 'Raghava Rama',
   address: 'Rama Nilayam, Sulliya',
   region: 'Tulu Nadu & North Malabar',
 };
@@ -99,11 +99,11 @@ export const ARTIST_PROFILE = {
 };
 
 export const CONTACT_INFO = {
-  name: 'Rama Kalepadi',
+  name: 'Raghava Rama',
   address: 'Rama Nilayam, Sulliya',
   location: 'Rama Nilayam, Sulliya · Tulu Nadu & North Malabar',
   responseNote:
-    'Connect with Rama Kalepadi at Rama Nilayam, Sulliya for traditional Theyyam, Kola rituals, and cultural heritage information.',
+    'Connect with Raghava Rama at Rama Nilayam, Sulliya for traditional Theyyam, Kola rituals, and cultural heritage information.',
 };
 
 export interface HeroSlide {
