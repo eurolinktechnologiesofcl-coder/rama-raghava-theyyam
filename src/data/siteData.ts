@@ -131,10 +131,10 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-3',
-    src: '/images/theyyam-tulunadu-shrine.jpg',
-    alt: 'Theyyam performer standing before a sacred Tulu Nadu Sano shrine illuminated by brass oil lamps and burning torches',
-    caption: 'Sacred Sano sanctum illuminated by Nilavilakku lamps and Choot torches',
-    tag: 'Tulu Nadu Sano',
+    src: '/images/hero-theyyam-fire-3.jpg',
+    alt: 'Theyyam performer holding twin burning coconut-frond torches in a night temple courtyard',
+    caption: 'Twin Choot torches and glowing sparks in the night courtyard',
+    tag: 'Choot Torchlight',
   },
 ];
 
@@ -286,21 +286,21 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'photo-8',
-    src: '/images/theyyam-tulunadu-shrine.jpg',
-    title: 'Sano — Sacred Shrine of Tulu Nadu',
-    category: 'Fire & Shrine',
+    src: '/images/theyyam-gallery-anklets.jpg',
+    title: 'Chilambu — Silver Anklets & Rhythm',
+    category: 'Performance',
     caption:
-      'Rows of brass oil lamps and burning torches illuminate the sacred sanctum during the nocturnal Deyyom invocation.',
-    location: 'Tulu Nadu Sano',
+      'Heavy traditional silver anklets, crimson-dyed feet, and swaying tender coconut palm fronds stepping beside glowing embers.',
+    location: 'Tulu Nadu Courtyard',
   },
   {
     id: 'photo-9',
-    src: '/images/theyyam-film-enquiries.jpg',
-    title: 'Firelit Invocation in Crimson & Gold',
-    category: 'Performance',
+    src: '/images/theyyam-gallery-torch.jpg',
+    title: 'Ceremonial Sword & Blazing Choot',
+    category: 'Fire & Shrine',
     caption:
-      'Theyyam performer in ornate Mudi headgear and marigold garlands illuminated amidst rising smoke and glowing embers.',
-    location: 'Tulu Nadu & North Malabar',
+      'Raised ritual sword illuminated by blazing coconut-leaf torches in front of an ancient wooden shrine at night.',
+    location: 'North Malabar & Tulu Nadu',
   },
 ];
 
