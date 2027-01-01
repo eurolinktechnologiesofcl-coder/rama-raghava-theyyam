@@ -144,7 +144,8 @@ export interface TheyyamTypeItem {
   title: string;
   subtitle: string;
   description: string;
-  videoId: string;
+  videoSrc: string;
+  startTime?: number;
   thumbnailSrc: string;
   regionNote: string;
 }
@@ -152,6 +153,7 @@ export interface TheyyamTypeItem {
 /**
  * Exact 5 Types of Theyyam in the user-specified order:
  * 1. Koragaje  2. Panjuruli  3. Kallurti  4. Komaraya  5. Pethalan
+ * All videos are hosted locally as clean MP4s (zero YouTube/Instagram branding).
  */
 export const THEYYAM_TYPES: TheyyamTypeItem[] = [
   {
@@ -161,8 +163,8 @@ export const THEYYAM_TYPES: TheyyamTypeItem[] = [
     subtitle: 'Beloved Daiva of Tulu Nadu',
     description:
       'Deeply venerated across Tulu Nadu and coastal Karnataka, Koragaje is worshipped with profound devotion as a compassionate protector to whom devotees bring their sorrows and prayers.',
-    videoId: 'rVHzsy7X3Cc',
-    thumbnailSrc: 'https://i.ytimg.com/vi/rVHzsy7X3Cc/hqdefault.jpg',
+    videoSrc: '/videos/koragaje.mp4',
+    thumbnailSrc: '/videos/poster-koragaje.jpg',
     regionNote: 'Tulu Nadu Tradition',
   },
   {
@@ -172,8 +174,9 @@ export const THEYYAM_TYPES: TheyyamTypeItem[] = [
     subtitle: 'Guardian Spirit of the Land',
     description:
       'Panjuruli (Varnara Panjurli) is one of the most widely revered Daivas across Tulu Nadu and Kasaragod, invoked for protection of the household, harvests, and ancestral lineage.',
-    videoId: 'ucXYuX0rEyA',
-    thumbnailSrc: 'https://i.ytimg.com/vi/ucXYuX0rEyA/hqdefault.jpg',
+    videoSrc: '/videos/panjuruli-kallurti.mp4',
+    startTime: 0,
+    thumbnailSrc: '/videos/poster-panjuruli.jpg',
     regionNote: 'Kasaragod & Tulu Nadu',
   },
   {
@@ -183,8 +186,9 @@ export const THEYYAM_TYPES: TheyyamTypeItem[] = [
     subtitle: 'Sathyadevatha of Truth & Justice',
     description:
       'Revered as Sathyadevatha Kallurti, this powerful ritual form embodies Satyam (Truth) and justice in Tulu Nadu and North Malabar, performed alongside Panjuruli in sacred sanos.',
-    videoId: 'ucXYuX0rEyA',
-    thumbnailSrc: 'https://i.ytimg.com/vi/ucXYuX0rEyA/hq2.jpg',
+    videoSrc: '/videos/panjuruli-kallurti.mp4',
+    startTime: 45,
+    thumbnailSrc: '/videos/poster-kallurti.jpg',
     regionNote: 'Anangoor, Kasaragod & Tulu Nadu',
   },
   {
@@ -194,8 +198,8 @@ export const THEYYAM_TYPES: TheyyamTypeItem[] = [
     subtitle: 'Komaraya Chamundi Tradition',
     description:
       'A commanding Chamundi tradition celebrated in Kaliyattam and Tulu Nadu shrines, distinguished by fierce ritual presence, vibrant crimson vestments, and majestic ceremonial movement.',
-    videoId: '9wTzaR-yh9o',
-    thumbnailSrc: 'https://i.ytimg.com/vi/9wTzaR-yh9o/hqdefault.jpg',
+    videoSrc: '/videos/komaraya.mp4',
+    thumbnailSrc: '/videos/poster-komaraya.jpg',
     regionNote: 'Kaliyattam Tradition',
   },
   {
@@ -205,8 +209,8 @@ export const THEYYAM_TYPES: TheyyamTypeItem[] = [
     subtitle: 'Traditional Tulu Nadan Theyyam',
     description:
       'An ancient ritual form rooted in the sacred performance traditions of Tulu Nadu, preserving distinctive drum rhythms, traditional face painting, and ceremonial choreography.',
-    videoId: 'GS0c28ofzxU',
-    thumbnailSrc: 'https://i.ytimg.com/vi/GS0c28ofzxU/hqdefault.jpg',
+    videoSrc: '/videos/pethalan.mp4',
+    thumbnailSrc: '/videos/poster-pethalan.jpg',
     regionNote: 'Tulu Nadu Heritage',
   },
 ];

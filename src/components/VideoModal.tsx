@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import type { TheyyamTypeItem } from '../data/siteData';
 
@@ -10,6 +10,8 @@ interface VideoModalProps {
 }
 
 export function VideoModal({ items, activeIndex, onClose, onSelect }: VideoModalProps) {
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+
   useEffect(() => {
     if (activeIndex === null) return;
     const onKeyDown = (e: KeyboardEvent) => {
@@ -25,9 +27,18 @@ export function VideoModal({ items, activeIndex, onClose, onSelect }: VideoModal
     };
   }, [activeIndex, items.length, onClose, onSelect]);
 
-  if (activeIndex === null) return null;
-  const current = items[activeIndex];
-  if (!current) return null;
+  const current = activeIndex !== null ? items[activeIndex] : null;
+
+  useEffect(() => {
+    const el = videoRef.current;
+    if (!el || !current) return;
+    el.currentTime = current.startTime ?? 0;
+    el.play().catch(() => {
+      // Browser autoplay fallback; user can press play
+    });
+  }, [current]);
+
+  if (activeIndex === null || !current) return null;
 
   return (
     <div
@@ -66,19 +77,27 @@ export function VideoModal({ items, activeIndex, onClose, onSelect }: VideoModal
           </button>
         </div>
 
-        {/* Inline Embedded Video Player */}
-        <div className="relative w-full aspect-video bg-[#120402]">
-          <iframe
-            key={`${current.id}-${current.videoId}`}
-            src={`https://www.youtube-nocookie.com/embed/${current.videoId}?autoplay=1&rel=0&modestbranding=1&iv_load_policy=3`}
-            title={current.title}
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowFullScreen
-            className="w-full h-full border-0"
+        {/* Clean Local HTML5 Video Player — Zero YouTube/Instagram Titles or Logos */}
+        <div className="relative w-full aspect-video bg-[#0B0302] flex items-center justify-center">
+          <video
+            ref={videoRef}
+            key={current.id}
+            src={current.videoSrc}
+            poster={current.thumbnailSrc}
+            controls
+            autoPlay
+            playsInline
+            controlsList="nodownload"
+            onLoadedMetadata={(e) => {
+              if (current.startTime) {
+                e.currentTarget.currentTime = current.startTime;
+              }
+            }}
+            className="w-full h-full object-contain bg-[#0B0302]"
           />
         </div>
 
-        {/* Bottom Switcher Bar (switch between all 5 Theyyam forms without leaving) */}
+        {/* Bottom Switcher Bar */}
         <div className="px-6 py-4 bg-[#1C0906] border-t border-[#E8A842]/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-2">
             {items.map((item, idx) => (
@@ -120,4 +139,3 @@ export function VideoModal({ items, activeIndex, onClose, onSelect }: VideoModal
     </div>
   );
 }
-
