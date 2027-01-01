@@ -30,7 +30,7 @@ export function HomePage() {
     <>
       <PageMeta
         title="Raghava Rama — Theyyams of Tulunadu | Rama Kalepadi"
-        description="Raghava Rama — Traditional Theyyam & Deyyom ritual performer Rama Kalepadi from Rama Nilayam, Sulliya, Tulu Nadu and North Malabar."
+        description="Raghava Rama — Traditional Theyyam & Deyyom ritual performer Rama Kalepadi from Rama Nilayam, Sulliya, Tulu Nadu."
       />
 
       {/* 1. FULL-SECTION FIRE HERO SLIDER */}
@@ -216,7 +216,7 @@ export function HomePage() {
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.28em] text-[#E8A842]">
-                  Shared Sacred Lineage · North Kerala &amp; Tulu Region
+                  Sacred Lineage · Tulu Region
                 </p>
                 <p className="mt-2 text-sm text-[#DEC6B0] max-w-2xl">
                   {ABOUT_THEYYAM_ARTICLE.closingNote}
@@ -262,7 +262,7 @@ export function HomePage() {
               <h2 className="font-ornate text-3xl sm:text-4xl lg:text-5xl text-[#FDF4E7] leading-tight">
                 Preserving the Sacred Flame
                 <span className="block font-editorial italic font-normal text-[#E8A842] text-4xl sm:text-5xl lg:text-6xl mt-1">
-                  of Tulu Nadu &amp; North Malabar
+                  of Tulu Nadu
                 </span>
               </h2>
 
@@ -299,7 +299,7 @@ export function HomePage() {
             <div className="lg:col-span-5" data-aos="zoom-in" data-aos-duration="950">
               <div className="relative max-w-sm mx-auto aspect-[4/5] overflow-hidden bg-[#2F100A] film-frame">
                 <img
-                  src="/images/theyyam-film-enquiries.jpg"
+                  src="/images/theyyam-film-enquiries.jpg?v5"
                   alt="Firelit Theyyam performer amidst glowing embers in Tulu Nadu tradition"
                   loading="lazy"
                   className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"

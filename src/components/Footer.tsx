@@ -19,7 +19,7 @@ export function Footer() {
             </Link>
             <p className="mt-4 text-sm leading-relaxed max-w-sm text-[#DEC6B0]">
               Traditional Theyyam &amp; Deyyom ritual artistry rooted in the sacred shrines and
-              living cultural heritage of Tulu Nadu and North Malabar.
+              living cultural heritage of Tulu Nadu.
             </p>
           </div>
 
@@ -64,7 +64,7 @@ export function Footer() {
                 <span>{CONTACT_INFO.address}</span>
               </p>
               <p className="text-xs uppercase tracking-[0.2em] text-[#DEC6B0]/85 pl-6">
-                Tulu Nadu &amp; North Malabar
+                Tulu Nadu
               </p>
             </div>
           </div>
@@ -75,7 +75,7 @@ export function Footer() {
             © {new Date().getFullYear()} {SITE_META.brandTitle} · {CONTACT_INFO.address}
           </p>
           <p className="text-[11px] uppercase tracking-[0.22em] text-[#E8A842]/80">
-            Tulu Nadu &amp; North Malabar
+            Tulu Nadu
           </p>
         </div>
       </div>

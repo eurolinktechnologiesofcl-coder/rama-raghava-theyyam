@@ -161,3 +161,4 @@ export function ArtistMediaSlider({
     </div>
   );
 }
+

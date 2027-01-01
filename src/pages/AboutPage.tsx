@@ -16,7 +16,7 @@ const ABOUT_LIGHTBOX_PHOTOS: GalleryPhoto[] = ABOUT_ONLY_IMAGES.map((item) => ({
   title: item.title,
   category: item.id === 'artist-1' ? 'Artist Portrait' : 'Performance',
   caption: item.caption,
-  location: 'Rama Kalepadi · Tulu Nadu & North Malabar',
+  location: 'Rama Kalepadi · Tulu Nadu',
 }));
 
 export function AboutPage() {
@@ -29,7 +29,7 @@ export function AboutPage() {
     <>
       <PageMeta
         title="About Rama Kalepadi — Raghava Rama"
-        description="Meet Rama Kalepadi of Rama Nilayam, Sulliya — authentic Theyyam & Kola ritual performer from Tulu Nadu and North Malabar."
+        description="Meet Rama Kalepadi of Rama Nilayam, Sulliya — authentic Theyyam & Kola ritual performer from Tulu Nadu."
       />
 
       {/* Compact Decorative Header */}
@@ -52,7 +52,7 @@ export function AboutPage() {
               <MapPin className="w-4 h-4 text-[#D9381E]" />
               <div className="text-xs">
                 <span className="block text-[#FDF4E7] font-medium">Rama Nilayam, Sulliya</span>
-                <span className="text-[#DEC6B0]">Tulu Nadu &amp; North Malabar</span>
+                <span className="text-[#DEC6B0]">Tulu Nadu</span>
               </div>
             </div>
           </div>
@@ -135,7 +135,7 @@ export function AboutPage() {
                   Sacred Lineage
                 </p>
                 <h3 className="font-editorial text-3xl text-[#FDF4E7]">
-                  Rooted in Tulu Nadu &amp; North Malabar
+                  Rooted in Tulu Nadu
                 </h3>
                 <div className="h-[1px] w-16 bg-[#D9381E] my-5" />
                 <p className="text-sm sm:text-base leading-[1.85] text-[#DEC6B0]">

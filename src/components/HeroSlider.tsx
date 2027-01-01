@@ -56,7 +56,7 @@ export function HeroSlider() {
           <div className="flex items-center gap-2.5 sm:gap-3 mb-3.5 sm:mb-5">
             <span className="h-[1px] w-7 sm:w-10 bg-[#D9381E] shrink-0" />
             <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] sm:tracking-[0.3em] text-[#E8A842]">
-              {SITE_META.brandTitle} · Tulu Nadu &amp; North Malabar
+              {SITE_META.brandTitle} · Tulu Nadu
             </span>
           </div>
 
