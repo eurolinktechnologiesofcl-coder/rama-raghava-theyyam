@@ -6,8 +6,8 @@ export function ContactPage() {
   return (
     <>
       <PageMeta
-        title="Contact — Rama Raghava | Rama Nilayam, Sulliya"
-        description="Rama Raghava, Rama Nilayam, Sulliya — Theyyam of Tulu Nadu & North Malabar."
+        title="Contact — Rama Kalepadi | Ragha Varama"
+        description="Rama Kalepadi, Rama Nilayam, Sulliya — Theyyam of Tulu Nadu & North Malabar."
       />
 
       {/* Page Header */}
@@ -19,7 +19,7 @@ export function ContactPage() {
           <h1 className="font-ornate text-4xl sm:text-5xl lg:text-6xl text-[#FDF4E7] leading-tight">
             Contact
             <span className="block font-editorial italic font-normal text-[#E8A842] text-5xl sm:text-6xl lg:text-7xl mt-1">
-              Rama Raghava
+              Rama Kalepadi
             </span>
           </h1>
         </div>

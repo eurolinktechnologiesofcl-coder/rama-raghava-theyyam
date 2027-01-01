@@ -3,7 +3,7 @@
  */
 
 export const SITE_META = {
-  brandTitle: 'Rama Raghava',
+  brandTitle: 'Ragha Varama',
   brandSubtitle: 'Theyyam of Tulu Nadu & North Malabar',
   heroHeading: 'Theyyams of Tulunadu',
   heroSubheading:
@@ -12,21 +12,21 @@ export const SITE_META = {
 
 export const ADDRESS_HIGHLIGHT = {
   label: 'Address',
-  name: 'Rama Raghava',
+  name: 'Rama Kalepadi',
   address: 'Rama Nilayam, Sulliya',
   region: 'Tulu Nadu & North Malabar',
 };
 
 export const ARTIST_PROFILE = {
-  displayName: 'Rama Raghava',
+  displayName: 'Rama Kalepadi',
   roleTitle: 'Traditional Theyyam & Deyyom Ritual Performer',
   region: 'Rama Nilayam, Sulliya · Tulu Nadu & North Malabar',
   portraitSrc: '/images/artist-portrait.jpeg',
-  portraitAlt: 'Portrait of Rama Raghava wearing sacred vibhuti markings',
+  portraitAlt: 'Portrait of Rama Kalepadi wearing sacred vibhuti markings',
   shortIntro:
-    'Rooted in the sacred kavus, sanos, and tharavad shrines spanning Tulu Nadu and North Malabar, Rama Raghava upholds the living tradition of Theyyam—its sacred makeup, ceremonial headgear, firelit movement, and ancestral devotion.',
+    'Rooted in the sacred kavus, sanos, and tharavad shrines spanning Tulu Nadu and North Malabar, Rama Kalepadi upholds the living tradition of Theyyam—its sacred makeup, ceremonial headgear, firelit movement, and ancestral devotion.',
   biographyParagraphs: [
-    'Hailing from Sulliya in Tulu Nadu, Rama Raghava preserves the sacred ritual heritage of Deyyom and Theyyam across the cultural continuum between the Kalyanapuram and Chandragiri rivers and into North Malabar.',
+    'Hailing from Sulliya in Tulu Nadu, Rama Kalepadi preserves the sacred ritual heritage of Deyyom and Theyyam across the cultural continuum between the Kalyanapuram and Chandragiri rivers and into North Malabar.',
     'Each performance demands complete physical, vocal, and spiritual immersion—from hours of natural mineral face painting (Mukhathezhuthu) and palm-frond costume crafting to the sacred firelit invocation before the shrine.',
   ],
   showcasePhotos: [
@@ -34,9 +34,9 @@ export const ARTIST_PROFILE = {
       id: 'artist-1',
       label: '01 · The Artist',
       src: '/images/artist-portrait.jpeg',
-      title: 'Rama Raghava — Before the Transformation',
+      title: 'Rama Kalepadi — Before the Transformation',
       caption:
-        'Portrait of Rama Raghava wearing sacred vibhuti markings on the forehead, chest, and arms prior to donning the ceremonial Kola vestments.',
+        'Portrait of Rama Kalepadi wearing sacred vibhuti markings on the forehead, chest, and arms prior to donning the ceremonial Kola vestments.',
     },
     {
       id: 'artist-2',
@@ -44,7 +44,7 @@ export const ARTIST_PROFILE = {
       src: '/images/theyyam-kola-1.jpeg',
       title: 'Kola Performance in Full Prabhavali Attire',
       caption:
-        'Rama Raghava performing in monumental circular Prabhavali back-halo, marigold and jasmine garlands, tender coconut palm-leaf skirt, and sacred ritual sword at night.',
+        'Rama Kalepadi performing in monumental circular Prabhavali back-halo, marigold and jasmine garlands, tender coconut palm-leaf skirt, and sacred ritual sword at night.',
     },
     {
       id: 'artist-3',
@@ -52,11 +52,11 @@ export const ARTIST_PROFILE = {
       src: '/images/theyyam-kola-2.jpeg',
       title: 'Mukhathezhuthu & Ceremonial Stance',
       caption:
-        'Rama Raghava in traditional yellow mineral face painting, crimson tunic, silver anklets, and floral garlands during a nocturnal shrine performance.',
+        'Rama Kalepadi in traditional yellow mineral face painting, crimson tunic, silver anklets, and floral garlands during a nocturnal shrine performance.',
     },
   ],
   editableDetails: [
-    { label: 'Artist Name', value: 'Rama Raghava' },
+    { label: 'Artist Name', value: 'Rama Kalepadi' },
     { label: 'Address', value: 'Rama Nilayam, Sulliya' },
     { label: 'Traditional Region', value: 'Tulu Nadu & North Malabar' },
     { label: 'Primary Forms', value: 'Koragaje, Panjuruli, Kallurti, Komaraya, Pethalan' },
@@ -99,11 +99,11 @@ export const ARTIST_PROFILE = {
 };
 
 export const CONTACT_INFO = {
-  name: 'Rama Raghava',
+  name: 'Rama Kalepadi',
   address: 'Rama Nilayam, Sulliya',
   location: 'Rama Nilayam, Sulliya · Tulu Nadu & North Malabar',
   responseNote:
-    'Connect with Rama Raghava at Rama Nilayam, Sulliya for traditional Theyyam, Kola rituals, and cultural heritage information.',
+    'Connect with Rama Kalepadi at Rama Nilayam, Sulliya for traditional Theyyam, Kola rituals, and cultural heritage information.',
 };
 
 export interface HeroSlide {

@@ -11,7 +11,7 @@ const ABOUT_LIGHTBOX_PHOTOS: GalleryPhoto[] = ARTIST_PROFILE.showcasePhotos.map(
   title: item.title,
   category: item.id === 'artist-1' ? 'Artist Portrait' : 'Performance',
   caption: item.caption,
-  location: 'Rama Raghava · Tulu Nadu & North Malabar',
+  location: 'Rama Kalepadi · Tulu Nadu & North Malabar',
 }));
 
 export function AboutPage() {
@@ -32,8 +32,8 @@ export function AboutPage() {
   return (
     <>
       <PageMeta
-        title="About Rama Raghava — Theyyam Artist & Kola Performer"
-        description="Meet Rama Raghava of Rama Nilayam, Sulliya — authentic Theyyam & Kola ritual performer from Tulu Nadu and North Malabar."
+        title="About Rama Kalepadi — Ragha Varama"
+        description="Meet Rama Kalepadi of Rama Nilayam, Sulliya — authentic Theyyam & Kola ritual performer from Tulu Nadu and North Malabar."
       />
 
       {/* Compact Decorative Header */}
@@ -197,8 +197,67 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* SECTION 3: Interactive Craft & Ritual Explorer */}
+      {/* SECTION 3: Three-Image Performance Triptych (All 3 authentic photos of him together) */}
       <section className="py-16 lg:py-24 fire-section-warm border-t border-[#E8A842]/20">
+        <div className="max-w-7xl mx-auto px-6 lg:px-10">
+          <div className="text-center max-w-2xl mx-auto" data-aos="fade-up" data-aos-duration="850">
+            <p className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842] mb-3">
+              The Artist &amp; His Kola
+            </p>
+            <h2 className="font-ornate text-3xl sm:text-4xl lg:text-5xl text-[#FDF4E7]">
+              Three Moments of Transformation
+            </h2>
+            <div className="ornament-rule max-w-xs mx-auto mt-5">
+              <span className="text-[#E8A842] text-xs">❖</span>
+            </div>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => (
+              <figure
+                key={photo.id}
+                data-aos="zoom-in"
+                data-aos-delay={idx * 110}
+                data-aos-duration="900"
+                className="group ornate-panel overflow-hidden flex flex-col p-3"
+              >
+                <button
+                  type="button"
+                  onClick={() => setLightboxIndex(idx)}
+                  className="relative block w-full aspect-[2/3] overflow-hidden focus:outline-none"
+                  aria-label={`Open ${photo.title} in lightbox`}
+                >
+                  <img
+                    src={photo.src}
+                    alt={photo.title}
+                    width={683}
+                    height={1024}
+                    loading="lazy"
+                    className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-[#1C0906]/0 group-hover:bg-[#1C0906]/35 transition-colors duration-500 flex items-center justify-center">
+                    <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 rounded-full border border-[#E8A842] bg-[#1C0906]/80 text-[#FDF4E7] flex items-center justify-center">
+                      <Expand className="w-5 h-5" />
+                    </span>
+                  </div>
+                </button>
+                <figcaption className="p-4 flex-1 flex flex-col">
+                  <span className="text-[10px] uppercase tracking-[0.26em] text-[#E8A842]">
+                    {photo.label}
+                  </span>
+                  <h3 className="mt-1.5 font-editorial text-2xl text-[#FDF4E7]">{photo.title}</h3>
+                  <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#DEC6B0]">
+                    {photo.caption}
+                  </p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 4: Interactive Craft & Ritual Explorer */}
+      <section className="py-16 lg:py-24 fire-section-deep border-t border-[#E8A842]/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="max-w-3xl" data-aos="fade-up" data-aos-duration="850">
             <p className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842] mb-3">

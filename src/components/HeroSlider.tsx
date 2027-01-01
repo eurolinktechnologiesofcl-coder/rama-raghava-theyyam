@@ -85,7 +85,7 @@ export function HeroSlider() {
               to="/about"
               className="inline-flex items-center justify-center gap-2 px-6 py-3.5 border border-[#E8A842]/70 bg-[#1C0906]/55 hover:border-[#E8A842] hover:bg-[#E8A842]/15 text-[#FDF4E7] hover:text-[#F5C76B] text-[11px] sm:text-xs uppercase tracking-[0.22em] transition-colors duration-300"
             >
-              About Rama Raghava
+              About Rama Kalepadi
             </Link>
           </div>
         </div>

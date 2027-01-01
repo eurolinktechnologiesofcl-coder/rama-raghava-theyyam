@@ -10,7 +10,7 @@ export function GalleryPage() {
   return (
     <>
       <PageMeta
-        title="Main Deyyams — Rama Raghava"
+        title="Main Deyyams — Ragha Varama"
         description="Main Deyyams of Tulunadu — Koragaje, Panjuruli, Kallurti, Komaraya, and Pethalan."
       />
 
