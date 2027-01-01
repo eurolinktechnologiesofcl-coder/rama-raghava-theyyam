@@ -103,27 +103,27 @@ export function GalleryPage() {
             </span>
           </div>
 
-          {/* Masonry Columns Grid */}
-          <div className="mt-12 columns-1 sm:columns-2 lg:columns-3 gap-8 space-y-8">
+          {/* Uniform 3-Column Museum Grid (zero uneven gaps) */}
+          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredPhotos.map((photo, index) => (
               <figure
                 key={photo.id}
                 data-aos="zoom-in"
                 data-aos-delay={(index % 3) * 80}
                 data-aos-duration="900"
-                className="break-inside-avoid group bg-[#230B07] border border-[#E8A842]/25 overflow-hidden"
+                className="group bg-[#230B07] border border-[#E8A842]/25 overflow-hidden flex flex-col h-full"
               >
                 <button
                   type="button"
                   onClick={() => setLightboxIndex(index)}
-                  className="relative block w-full text-left overflow-hidden focus:outline-none"
+                  className="relative block w-full aspect-[4/5] text-left overflow-hidden focus:outline-none bg-[#180704]"
                   aria-label={`Open ${photo.title} in lightbox`}
                 >
                   <img
                     src={photo.src}
                     alt={photo.title}
                     loading="lazy"
-                    className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                    className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]"
                   />
                   <div className="absolute inset-0 bg-[#230B07]/0 group-hover:bg-[#230B07]/35 transition-colors duration-500 flex items-center justify-center">
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 rounded-full border border-[#E8A842] bg-[#230B07]/80 text-[#FDF4E7] flex items-center justify-center">
@@ -131,7 +131,7 @@ export function GalleryPage() {
                     </span>
                   </div>
                 </button>
-                <figcaption className="p-5">
+                <figcaption className="p-5 flex-1 flex flex-col">
                   <p className="text-[10px] uppercase tracking-[0.24em] text-[#E8A842]">
                     {photo.category}
                   </p>
