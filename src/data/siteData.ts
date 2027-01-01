@@ -131,9 +131,9 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-3',
-    src: '/images/theyyam-tulunadu-shrine.jpg',
-    alt: 'Theyyam performer standing before a sacred Tulu Nadu Sano shrine illuminated by brass oil lamps and burning torches',
-    caption: 'Sacred Sano sanctum illuminated by Nilavilakku lamps and Choot torches',
+    src: '/images/hero-theyyam-fire-3.jpg',
+    alt: 'Theyyam performer in traditional crown and garlands illuminated at night amidst devotees',
+    caption: 'Nocturnal Kavu invocation in Tulu Nadu and North Malabar',
     tag: 'Tulu Nadu Sano',
   },
 ];
