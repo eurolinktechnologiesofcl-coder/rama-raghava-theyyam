@@ -45,146 +45,7 @@ export function HomePage() {
       {/* 1. FULL-SECTION FIRE HERO SLIDER */}
       <HeroSlider />
 
-      {/* 2. ABOUT ARTIST — Decorative 3-Image Interactive Collage */}
-      <section className="py-20 lg:py-28 fire-section-warm border-t border-[#E8A842]/20">
-        <div className="max-w-7xl mx-auto px-6 lg:px-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-            {/* Left: Clean Single-Frame 3-Image Slider with Dots at Bottom */}
-            <div className="lg:col-span-5" data-aos="fade-right" data-aos-duration="900">
-              <div className="max-w-md mx-auto lg:mx-0">
-                <div className="group relative aspect-[3/4] overflow-hidden bg-[#230B07] film-frame">
-                  {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => (
-                    <img
-                      key={photo.id}
-                      src={photo.src}
-                      alt={photo.title}
-                      width={683}
-                      height={1024}
-                      loading={idx === 0 ? 'eager' : 'lazy'}
-                      className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 ${
-                        idx === featuredArtistPhoto ? 'opacity-100' : 'opacity-0'
-                      }`}
-                    />
-                  ))}
-
-                  {/* Decorative Gold Corner Filigree */}
-                  <span className="pointer-events-none absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#E8A842]/80" />
-                  <span className="pointer-events-none absolute top-3 right-3 w-5 h-5 border-t-2 border-r-2 border-[#E8A842]/80" />
-                  <span className="pointer-events-none absolute bottom-3 left-3 w-5 h-5 border-b-2 border-l-2 border-[#E8A842]/80" />
-                  <span className="pointer-events-none absolute bottom-3 right-3 w-5 h-5 border-b-2 border-r-2 border-[#E8A842]/80" />
-
-                  {/* Subtle Prev/Next Arrows on Hover */}
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setFeaturedArtistPhoto(
-                        (prev) =>
-                          (prev - 1 + ARTIST_PROFILE.showcasePhotos.length) %
-                          ARTIST_PROFILE.showcasePhotos.length
-                      )
-                    }
-                    aria-label="Previous artist photo"
-                    className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-[#1C0906]/70 border border-[#E8A842]/50 text-[#FDF4E7] hover:text-[#E8A842] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
-                  >
-                    <ChevronLeft className="w-4 h-4" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setFeaturedArtistPhoto(
-                        (prev) => (prev + 1) % ARTIST_PROFILE.showcasePhotos.length
-                      )
-                    }
-                    aria-label="Next artist photo"
-                    className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-[#1C0906]/70 border border-[#E8A842]/50 text-[#FDF4E7] hover:text-[#E8A842] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
-                  >
-                    <ChevronRight className="w-4 h-4" />
-                  </button>
-
-                  {/* Caption Bar */}
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1C0906]/95 via-[#1C0906]/60 to-transparent px-5 pt-10 pb-4">
-                    <span className="text-[10px] uppercase tracking-[0.26em] text-[#E8A842]">
-                      {ARTIST_PROFILE.showcasePhotos[featuredArtistPhoto].label}
-                    </span>
-                    <p className="font-editorial text-xl text-[#FDF4E7] leading-snug mt-0.5">
-                      {ARTIST_PROFILE.showcasePhotos[featuredArtistPhoto].title}
-                    </p>
-                  </div>
-                </div>
-
-                {/* Clean Slider Dots Below Image */}
-                <div
-                  className="mt-4 flex items-center justify-center gap-2.5"
-                  role="tablist"
-                  aria-label="Artist photographs"
-                >
-                  {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => {
-                    const isActive = idx === featuredArtistPhoto;
-                    return (
-                      <button
-                        key={photo.id}
-                        type="button"
-                        role="tab"
-                        aria-selected={isActive}
-                        aria-label={`Show ${photo.label}`}
-                        onClick={() => setFeaturedArtistPhoto(idx)}
-                        className={`h-2.5 rounded-full transition-all duration-300 ${
-                          isActive
-                            ? 'w-8 bg-[#D9381E] shadow-[0_0_12px_rgba(217,56,30,0.65)]'
-                            : 'w-2.5 bg-[#E8A842]/40 hover:bg-[#E8A842]'
-                        }`}
-                      />
-                    );
-                  })}
-                </div>
-              </div>
-            </div>
-
-            {/* Right: Decorative Artist Introduction Panel */}
-            <div className="lg:col-span-7" data-aos="fade-up" data-aos-duration="900">
-              <div className="ornate-panel p-8 sm:p-10">
-                <p className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842] mb-3">
-                  Chapter I · About the Artist
-                </p>
-                <h2 className="font-ornate text-3xl sm:text-4xl lg:text-[2.75rem] text-[#FDF4E7] leading-tight">
-                  {ARTIST_PROFILE.displayName}
-                  <span className="block font-editorial italic font-normal text-[#E8A842] text-3xl sm:text-4xl mt-1">
-                    Living Vessel of Sacred Art
-                  </span>
-                </h2>
-
-                <div className="ornament-rule my-6">
-                  <span className="text-[#E8A842] text-xs">❖</span>
-                </div>
-
-                <p className="text-base leading-relaxed text-[#FDF4E7]/90 font-light">
-                  {ARTIST_PROFILE.shortIntro}
-                </p>
-
-                <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#DEC6B0]">
-                  {ARTIST_PROFILE.biographyParagraphs[1]}
-                </p>
-
-                <div className="mt-8 pt-6 border-t border-[#E8A842]/20 flex flex-wrap items-center justify-between gap-4">
-                  <Link
-                    to="/about"
-                    className="group inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-[#D9381E] hover:bg-[#A6220E] text-[#FDF4E7] text-xs uppercase tracking-[0.24em] shadow-[0_8px_24px_rgba(217,56,30,0.35)] transition-all duration-300"
-                  >
-                    <span>Explore Full Biography</span>
-                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-
-                  <span className="text-[11px] uppercase tracking-[0.2em] text-[#E8A842]">
-                    {ADDRESS_HIGHLIGHT.address}
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 3. TYPES OF THEYYAM (Exact 5 forms in order: Koragaje, Panjuruli, Kallurti, Komaraya, Pethalan — plays inline!) */}
+      {/* 2. TYPES OF THEYYAM (Exact 5 forms in order: Koragaje, Panjuruli, Kallurti, Komaraya, Pethalan) */}
       <section className="py-24 lg:py-32 fire-section-deep border-t border-[#E8A842]/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div
@@ -194,7 +55,7 @@ export function HomePage() {
           >
             <div className="max-w-3xl">
               <p className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842] mb-4">
-                Chapter II · Sacred Forms
+                Chapter I · Sacred Forms
               </p>
               <h2 className="font-ornate text-3xl sm:text-4xl lg:text-5xl text-[#FDF4E7]">
                 Types of Theyyam
@@ -277,12 +138,12 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 4. ABOUT THEYYAM — Interactive Cultural Monograph with New Shrine Photography */}
+      {/* 3. ABOUT THEYYAM — Interactive Cultural Monograph with Shrine Photography */}
       <section className="py-24 lg:py-32 fire-section-warm border-t border-[#E8A842]/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="text-center max-w-3xl mx-auto" data-aos="fade-up" data-aos-duration="900">
             <p className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842] mb-4">
-              Chapter III · {ABOUT_THEYYAM_ARTICLE.eyebrow}
+              Chapter II · {ABOUT_THEYYAM_ARTICLE.eyebrow}
             </p>
             <h2 className="font-ornate text-3xl sm:text-5xl text-[#FDF4E7]">
               {ABOUT_THEYYAM_ARTICLE.title}
@@ -292,7 +153,6 @@ export function HomePage() {
             </div>
           </div>
 
-          {/* Editorial Split: New Tulu Nadu Sano Photograph + Lead & Pull Quote */}
           <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6" data-aos="zoom-in" data-aos-duration="900">
               <div className="relative aspect-[16/10] overflow-hidden bg-[#230B07] film-frame">
@@ -396,7 +256,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 5. SACRED HERITAGE & ADDRESS SHOWCASE (No Film Enquiry / No Quote) */}
+      {/* 4. SACRED HERITAGE & LIVING DEVOTION */}
       <section className="py-24 lg:py-32 fire-cta-bg border-t border-[#E8A842]/25">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -404,7 +264,7 @@ export function HomePage() {
               <div className="flex items-center gap-3 mb-4">
                 <Flame className="w-4 h-4 text-[#D9381E]" />
                 <span className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842]">
-                  Chapter IV · Living Devotion
+                  Chapter III · Living Devotion
                 </span>
               </div>
 
@@ -455,6 +315,145 @@ export function HomePage() {
                 />
                 <span className="pointer-events-none absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#E8A842]/80" />
                 <span className="pointer-events-none absolute bottom-3 right-3 w-5 h-5 border-b-2 border-r-2 border-[#E8A842]/80" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 5. ABOUT THE ARTIST (RAMA KALEPADI) — LAST SECTION OF HOMEPAGE */}
+      <section className="py-20 lg:py-28 fire-section-warm border-t border-[#E8A842]/20">
+        <div className="max-w-7xl mx-auto px-6 lg:px-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+            {/* Left: Clean Single-Frame 3-Image Slider with Dots at Bottom */}
+            <div className="lg:col-span-5" data-aos="fade-right" data-aos-duration="900">
+              <div className="max-w-md mx-auto lg:mx-0">
+                <div className="group relative aspect-[3/4] overflow-hidden bg-[#230B07] film-frame">
+                  {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => (
+                    <img
+                      key={photo.id}
+                      src={photo.src}
+                      alt={photo.title}
+                      width={683}
+                      height={1024}
+                      loading={idx === 0 ? 'eager' : 'lazy'}
+                      className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 ${
+                        idx === featuredArtistPhoto ? 'opacity-100' : 'opacity-0'
+                      }`}
+                    />
+                  ))}
+
+                  {/* Decorative Gold Corner Filigree */}
+                  <span className="pointer-events-none absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#E8A842]/80" />
+                  <span className="pointer-events-none absolute top-3 right-3 w-5 h-5 border-t-2 border-r-2 border-[#E8A842]/80" />
+                  <span className="pointer-events-none absolute bottom-3 left-3 w-5 h-5 border-b-2 border-l-2 border-[#E8A842]/80" />
+                  <span className="pointer-events-none absolute bottom-3 right-3 w-5 h-5 border-b-2 border-r-2 border-[#E8A842]/80" />
+
+                  {/* Subtle Prev/Next Arrows on Hover */}
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setFeaturedArtistPhoto(
+                        (prev) =>
+                          (prev - 1 + ARTIST_PROFILE.showcasePhotos.length) %
+                          ARTIST_PROFILE.showcasePhotos.length
+                      )
+                    }
+                    aria-label="Previous artist photo"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-[#1C0906]/70 border border-[#E8A842]/50 text-[#FDF4E7] hover:text-[#E8A842] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setFeaturedArtistPhoto(
+                        (prev) => (prev + 1) % ARTIST_PROFILE.showcasePhotos.length
+                      )
+                    }
+                    aria-label="Next artist photo"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-[#1C0906]/70 border border-[#E8A842]/50 text-[#FDF4E7] hover:text-[#E8A842] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+                  >
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+
+                  {/* Caption Bar */}
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1C0906]/95 via-[#1C0906]/60 to-transparent px-5 pt-10 pb-4">
+                    <span className="text-[10px] uppercase tracking-[0.26em] text-[#E8A842]">
+                      {ARTIST_PROFILE.showcasePhotos[featuredArtistPhoto].label}
+                    </span>
+                    <p className="font-editorial text-xl text-[#FDF4E7] leading-snug mt-0.5">
+                      {ARTIST_PROFILE.showcasePhotos[featuredArtistPhoto].title}
+                    </p>
+                  </div>
+                </div>
+
+                {/* Clean Slider Dots Below Image */}
+                <div
+                  className="mt-4 flex items-center justify-center gap-2.5"
+                  role="tablist"
+                  aria-label="Artist photographs"
+                >
+                  {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => {
+                    const isActive = idx === featuredArtistPhoto;
+                    return (
+                      <button
+                        key={photo.id}
+                        type="button"
+                        role="tab"
+                        aria-selected={isActive}
+                        aria-label={`Show ${photo.label}`}
+                        onClick={() => setFeaturedArtistPhoto(idx)}
+                        className={`h-2.5 rounded-full transition-all duration-300 ${
+                          isActive
+                            ? 'w-8 bg-[#D9381E] shadow-[0_0_12px_rgba(217,56,30,0.65)]'
+                            : 'w-2.5 bg-[#E8A842]/40 hover:bg-[#E8A842]'
+                        }`}
+                      />
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+
+            {/* Right: Decorative Artist Introduction Panel */}
+            <div className="lg:col-span-7" data-aos="fade-up" data-aos-duration="900">
+              <div className="ornate-panel p-8 sm:p-10">
+                <p className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842] mb-3">
+                  Chapter IV · About the Artist
+                </p>
+                <h2 className="font-ornate text-3xl sm:text-4xl lg:text-[2.75rem] text-[#FDF4E7] leading-tight">
+                  {ARTIST_PROFILE.displayName}
+                  <span className="block font-editorial italic font-normal text-[#E8A842] text-3xl sm:text-4xl mt-1">
+                    Living Vessel of Sacred Art
+                  </span>
+                </h2>
+
+                <div className="ornament-rule my-6">
+                  <span className="text-[#E8A842] text-xs">❖</span>
+                </div>
+
+                <p className="text-base leading-relaxed text-[#FDF4E7]/90 font-light">
+                  {ARTIST_PROFILE.shortIntro}
+                </p>
+
+                <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#DEC6B0]">
+                  {ARTIST_PROFILE.biographyParagraphs[1]}
+                </p>
+
+                <div className="mt-8 pt-6 border-t border-[#E8A842]/20 flex flex-wrap items-center justify-between gap-4">
+                  <Link
+                    to="/about"
+                    className="group inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-[#D9381E] hover:bg-[#A6220E] text-[#FDF4E7] text-xs uppercase tracking-[0.24em] shadow-[0_8px_24px_rgba(217,56,30,0.35)] transition-all duration-300"
+                  >
+                    <span>Explore Full Biography</span>
+                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                  </Link>
+
+                  <span className="text-[11px] uppercase tracking-[0.2em] text-[#E8A842]">
+                    {ADDRESS_HIGHLIGHT.address}
+                  </span>
+                </div>
               </div>
             </div>
           </div>
