@@ -33,6 +33,7 @@ export const ARTIST_PROFILE = {
     {
       id: 'artist-1',
       label: '01 · The Artist',
+      mediaType: 'image' as const,
       src: '/images/artist-portrait.jpeg',
       title: 'Rama Kalepadi — Before the Transformation',
       caption:
@@ -41,6 +42,7 @@ export const ARTIST_PROFILE = {
     {
       id: 'artist-2',
       label: '02 · Sacred Prabhavali Kola',
+      mediaType: 'image' as const,
       src: '/images/theyyam-kola-1.jpeg',
       title: 'Kola Performance in Full Prabhavali Attire',
       caption:
@@ -49,10 +51,21 @@ export const ARTIST_PROFILE = {
     {
       id: 'artist-3',
       label: '03 · Ritual Dance & Makeup',
+      mediaType: 'image' as const,
       src: '/images/theyyam-kola-2.jpeg',
       title: 'Mukhathezhuthu & Ceremonial Stance',
       caption:
         'Rama Kalepadi in traditional yellow mineral face painting, crimson tunic, silver anklets, and floral garlands during a nocturnal shrine performance.',
+    },
+    {
+      id: 'artist-4',
+      label: '04 · Ritual Performance Video',
+      mediaType: 'video' as const,
+      src: '/videos/poster-artist.jpg',
+      videoSrc: '/videos/artist-performance.mp4',
+      title: 'Rama Kalepadi — Live Ritual Performance',
+      caption:
+        'Live Theyyam ritual performance video showcasing Rama Kalepadi in sacred traditional attire.',
     },
   ],
   editableDetails: [

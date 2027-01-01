@@ -1,11 +1,16 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Expand, MapPin } from 'lucide-react';
+import { ArtistMediaSlider } from '../components/ArtistMediaSlider';
 import { Lightbox } from '../components/Lightbox';
 import { PageMeta } from '../components/PageMeta';
 import { ABOUT_THEYYAM_ARTICLE, ARTIST_PROFILE, type GalleryPhoto } from '../data/siteData';
 
-const ABOUT_LIGHTBOX_PHOTOS: GalleryPhoto[] = ARTIST_PROFILE.showcasePhotos.map((item) => ({
+const ABOUT_ONLY_IMAGES = ARTIST_PROFILE.showcasePhotos.filter(
+  (item) => item.mediaType === 'image'
+);
+
+const ABOUT_LIGHTBOX_PHOTOS: GalleryPhoto[] = ABOUT_ONLY_IMAGES.map((item) => ({
   id: item.id,
   src: item.src,
   title: item.title,
@@ -15,18 +20,9 @@ const ABOUT_LIGHTBOX_PHOTOS: GalleryPhoto[] = ARTIST_PROFILE.showcasePhotos.map(
 }));
 
 export function AboutPage() {
-  const [selectedPhotoIdx, setSelectedPhotoIdx] = useState(0);
   const [activePillarIdx, setActivePillarIdx] = useState(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
-  useEffect(() => {
-    const timer = window.setInterval(() => {
-      setSelectedPhotoIdx((prev) => (prev + 1) % ARTIST_PROFILE.showcasePhotos.length);
-    }, 4000);
-    return () => window.clearInterval(timer);
-  }, []);
-
-  const activePhoto = ARTIST_PROFILE.showcasePhotos[selectedPhotoIdx];
   const activePillar = ARTIST_PROFILE.craftPillars[activePillarIdx];
 
   return (
@@ -63,65 +59,17 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* SECTION 1 (Compact): Interactive Portrait Stage + Biography */}
+      {/* SECTION 1 (Compact): Interactive Portrait + Video Stage & Biography */}
       <section className="py-16 lg:py-20 fire-section-warm">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          {/* Compact Interactive 3-Photo Stage */}
+          {/* Interactive Photos + Ritual Video Stage */}
           <div className="lg:col-span-5" data-aos="fade-right" data-aos-duration="900">
-            <div className="max-w-sm mx-auto">
-              <button
-                type="button"
-                onClick={() => setLightboxIndex(selectedPhotoIdx)}
-                className="group relative block w-full aspect-[3/4] overflow-hidden bg-[#230B07] film-frame focus:outline-none"
-                aria-label={`Inspect ${activePhoto.title} in full screen`}
-              >
-                <img
-                  key={activePhoto.id}
-                  src={activePhoto.src}
-                  alt={activePhoto.title}
-                  width={683}
-                  height={1024}
-                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
-                />
-                <span className="pointer-events-none absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#E8A842]/80" />
-                <span className="pointer-events-none absolute bottom-3 right-3 w-5 h-5 border-b-2 border-r-2 border-[#E8A842]/80" />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1C0906]/95 via-[#1C0906]/55 to-transparent p-4 text-left">
-                  <span className="text-[10px] uppercase tracking-[0.26em] text-[#E8A842]">
-                    {activePhoto.label}
-                  </span>
-                  <p className="font-editorial text-lg text-[#FDF4E7]">{activePhoto.title}</p>
-                </div>
-                <span className="absolute top-3.5 right-3.5 w-9 h-9 rounded-full border border-[#E8A842]/70 bg-[#1C0906]/75 text-[#FDF4E7] flex items-center justify-center opacity-90 group-hover:border-[#E8A842] transition-all">
-                  <Expand className="w-4 h-4" />
-                </span>
-              </button>
-
-              {/* Clean Slider Dots Below Image */}
-              <div
-                className="mt-4 flex items-center justify-center gap-2.5"
-                role="tablist"
-                aria-label="Artist photographs"
-              >
-                {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => {
-                  const active = idx === selectedPhotoIdx;
-                  return (
-                    <button
-                      key={photo.id}
-                      type="button"
-                      role="tab"
-                      aria-selected={active}
-                      onClick={() => setSelectedPhotoIdx(idx)}
-                      className={`h-2.5 rounded-full transition-all duration-300 ${
-                        active
-                          ? 'w-8 bg-[#D9381E] shadow-[0_0_12px_rgba(217,56,30,0.65)]'
-                          : 'w-2.5 bg-[#E8A842]/40 hover:bg-[#E8A842]'
-                      }`}
-                      aria-label={`View ${photo.label}`}
-                    />
-                  );
-                })}
-              </div>
-            </div>
+            <ArtistMediaSlider
+              maxWidthClass="max-w-sm mx-auto"
+              onOpenImageLightbox={(idx) => {
+                if (idx < ABOUT_LIGHTBOX_PHOTOS.length) setLightboxIndex(idx);
+              }}
+            />
           </div>
 
           {/* Right: Ornate Biography Card */}
@@ -175,7 +123,12 @@ export function AboutPage() {
             </div>
           </div>
 
-          <div className="lg:col-span-6" data-aos="fade-up" data-aos-delay="120" data-aos-duration="850">
+          <div
+            className="lg:col-span-6"
+            data-aos="fade-up"
+            data-aos-delay="120"
+            data-aos-duration="850"
+          >
             <div className="ornate-panel p-8 h-full flex flex-col justify-between">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.28em] text-[#E8A842] mb-3">
@@ -197,7 +150,7 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* SECTION 3: Three-Image Performance Triptych (All 3 authentic photos of him together) */}
+      {/* SECTION 3: Photos & Performance Video Showcase (All 3 Photos + Live Video Together) */}
       <section className="py-16 lg:py-24 fire-section-warm border-t border-[#E8A842]/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="text-center max-w-2xl mx-auto" data-aos="fade-up" data-aos-duration="850">
@@ -205,50 +158,61 @@ export function AboutPage() {
               The Artist &amp; His Kola
             </p>
             <h2 className="font-ornate text-3xl sm:text-4xl lg:text-5xl text-[#FDF4E7]">
-              Three Moments of Transformation
+              Moments of Transformation
             </h2>
             <div className="ornament-rule max-w-xs mx-auto mt-5">
               <span className="text-[#E8A842] text-xs">❖</span>
             </div>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
-            {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => (
+          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {ARTIST_PROFILE.showcasePhotos.map((item, idx) => (
               <figure
-                key={photo.id}
+                key={item.id}
                 data-aos="zoom-in"
-                data-aos-delay={idx * 110}
+                data-aos-delay={idx * 90}
                 data-aos-duration="900"
                 className="group ornate-panel overflow-hidden flex flex-col p-3"
               >
-                <button
-                  type="button"
-                  onClick={() => setLightboxIndex(idx)}
-                  className="relative block w-full aspect-[2/3] overflow-hidden focus:outline-none"
-                  aria-label={`Open ${photo.title} in lightbox`}
-                >
-                  <img
-                    src={photo.src}
-                    alt={photo.title}
-                    width={683}
-                    height={1024}
-                    loading="lazy"
-                    className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-[#1C0906]/0 group-hover:bg-[#1C0906]/35 transition-colors duration-500 flex items-center justify-center">
-                    <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 rounded-full border border-[#E8A842] bg-[#1C0906]/80 text-[#FDF4E7] flex items-center justify-center">
-                      <Expand className="w-5 h-5" />
-                    </span>
+                {item.mediaType === 'video' && item.videoSrc ? (
+                  <div className="relative w-full aspect-[2/3] overflow-hidden bg-[#140503]">
+                    <video
+                      src={item.videoSrc}
+                      poster={item.src}
+                      controls
+                      playsInline
+                      controlsList="nodownload"
+                      className="w-full h-full object-cover"
+                    />
                   </div>
-                </button>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIndex(idx)}
+                    className="relative block w-full aspect-[2/3] overflow-hidden focus:outline-none"
+                    aria-label={`Open ${item.title} in lightbox`}
+                  >
+                    <img
+                      src={item.src}
+                      alt={item.title}
+                      width={683}
+                      height={1024}
+                      loading="lazy"
+                      className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-[#1C0906]/0 group-hover:bg-[#1C0906]/35 transition-colors duration-500 flex items-center justify-center">
+                      <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 rounded-full border border-[#E8A842] bg-[#1C0906]/80 text-[#FDF4E7] flex items-center justify-center">
+                        <Expand className="w-5 h-5" />
+                      </span>
+                    </div>
+                  </button>
+                )}
                 <figcaption className="p-4 flex-1 flex flex-col">
                   <span className="text-[10px] uppercase tracking-[0.26em] text-[#E8A842]">
-                    {photo.label}
+                    {item.label}
                   </span>
-                  <h3 className="mt-1.5 font-editorial text-2xl text-[#FDF4E7]">{photo.title}</h3>
-                  <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#DEC6B0]">
-                    {photo.caption}
-                  </p>
+                  <h3 className="mt-1.5 font-editorial text-xl text-[#FDF4E7]">{item.title}</h3>
+                  <p className="mt-2 text-xs leading-relaxed text-[#DEC6B0]">{item.caption}</p>
                 </figcaption>
               </figure>
             ))}
@@ -281,10 +245,11 @@ export function AboutPage() {
                     key={pillar.title}
                     type="button"
                     onClick={() => setActivePillarIdx(idx)}
-                    className={`text-left p-5 border transition-all duration-300 ${active
+                    className={`text-left p-5 border transition-all duration-300 ${
+                      active
                         ? 'border-[#D9381E] bg-[#2F100A] shadow-[0_10px_30px_rgba(0,0,0,0.45)]'
                         : 'border-[#E8A842]/25 bg-[#230B07]/55 hover:border-[#E8A842]/60'
-                      }`}
+                    }`}
                   >
                     <div className="flex items-center gap-3">
                       <span className="font-ornate text-lg text-[#E8A842]">{pillar.numeral}</span>

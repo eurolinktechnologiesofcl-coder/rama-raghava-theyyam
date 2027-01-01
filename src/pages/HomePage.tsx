@@ -1,14 +1,13 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   ArrowUpRight,
-  ChevronLeft,
-  ChevronRight,
   Flame,
   MapPin,
   Play,
 } from 'lucide-react';
+import { ArtistMediaSlider } from '../components/ArtistMediaSlider';
 import { HeroSlider } from '../components/HeroSlider';
 import { PageMeta } from '../components/PageMeta';
 import { VideoModal } from '../components/VideoModal';
@@ -22,14 +21,6 @@ import {
 export function HomePage() {
   const [activeVideoIndex, setActiveVideoIndex] = useState<number | null>(null);
   const [activeChapterId, setActiveChapterId] = useState(ABOUT_THEYYAM_ARTICLE.sections[0].id);
-  const [featuredArtistPhoto, setFeaturedArtistPhoto] = useState(0);
-
-  useEffect(() => {
-    const timer = window.setInterval(() => {
-      setFeaturedArtistPhoto((prev) => (prev + 1) % ARTIST_PROFILE.showcasePhotos.length);
-    }, 4000);
-    return () => window.clearInterval(timer);
-  }, []);
 
   const activeChapter =
     ABOUT_THEYYAM_ARTICLE.sections.find((s) => s.id === activeChapterId) ??
@@ -325,95 +316,9 @@ export function HomePage() {
       <section className="py-20 lg:py-28 fire-section-warm border-t border-[#E8A842]/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-            {/* Left: Clean Single-Frame 3-Image Slider with Dots at Bottom */}
+            {/* Left: Clean Single-Frame Photos + Ritual Video Slider with Dots at Bottom */}
             <div className="lg:col-span-5" data-aos="fade-right" data-aos-duration="900">
-              <div className="max-w-md mx-auto lg:mx-0">
-                <div className="group relative aspect-[3/4] overflow-hidden bg-[#230B07] film-frame">
-                  {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => (
-                    <img
-                      key={photo.id}
-                      src={photo.src}
-                      alt={photo.title}
-                      width={683}
-                      height={1024}
-                      loading={idx === 0 ? 'eager' : 'lazy'}
-                      className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 ${
-                        idx === featuredArtistPhoto ? 'opacity-100' : 'opacity-0'
-                      }`}
-                    />
-                  ))}
-
-                  {/* Decorative Gold Corner Filigree */}
-                  <span className="pointer-events-none absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#E8A842]/80" />
-                  <span className="pointer-events-none absolute top-3 right-3 w-5 h-5 border-t-2 border-r-2 border-[#E8A842]/80" />
-                  <span className="pointer-events-none absolute bottom-3 left-3 w-5 h-5 border-b-2 border-l-2 border-[#E8A842]/80" />
-                  <span className="pointer-events-none absolute bottom-3 right-3 w-5 h-5 border-b-2 border-r-2 border-[#E8A842]/80" />
-
-                  {/* Subtle Prev/Next Arrows on Hover */}
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setFeaturedArtistPhoto(
-                        (prev) =>
-                          (prev - 1 + ARTIST_PROFILE.showcasePhotos.length) %
-                          ARTIST_PROFILE.showcasePhotos.length
-                      )
-                    }
-                    aria-label="Previous artist photo"
-                    className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-[#1C0906]/70 border border-[#E8A842]/50 text-[#FDF4E7] hover:text-[#E8A842] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
-                  >
-                    <ChevronLeft className="w-4 h-4" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setFeaturedArtistPhoto(
-                        (prev) => (prev + 1) % ARTIST_PROFILE.showcasePhotos.length
-                      )
-                    }
-                    aria-label="Next artist photo"
-                    className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-[#1C0906]/70 border border-[#E8A842]/50 text-[#FDF4E7] hover:text-[#E8A842] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
-                  >
-                    <ChevronRight className="w-4 h-4" />
-                  </button>
-
-                  {/* Caption Bar */}
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1C0906]/95 via-[#1C0906]/60 to-transparent px-5 pt-10 pb-4">
-                    <span className="text-[10px] uppercase tracking-[0.26em] text-[#E8A842]">
-                      {ARTIST_PROFILE.showcasePhotos[featuredArtistPhoto].label}
-                    </span>
-                    <p className="font-editorial text-xl text-[#FDF4E7] leading-snug mt-0.5">
-                      {ARTIST_PROFILE.showcasePhotos[featuredArtistPhoto].title}
-                    </p>
-                  </div>
-                </div>
-
-                {/* Clean Slider Dots Below Image */}
-                <div
-                  className="mt-4 flex items-center justify-center gap-2.5"
-                  role="tablist"
-                  aria-label="Artist photographs"
-                >
-                  {ARTIST_PROFILE.showcasePhotos.map((photo, idx) => {
-                    const isActive = idx === featuredArtistPhoto;
-                    return (
-                      <button
-                        key={photo.id}
-                        type="button"
-                        role="tab"
-                        aria-selected={isActive}
-                        aria-label={`Show ${photo.label}`}
-                        onClick={() => setFeaturedArtistPhoto(idx)}
-                        className={`h-2.5 rounded-full transition-all duration-300 ${
-                          isActive
-                            ? 'w-8 bg-[#D9381E] shadow-[0_0_12px_rgba(217,56,30,0.65)]'
-                            : 'w-2.5 bg-[#E8A842]/40 hover:bg-[#E8A842]'
-                        }`}
-                      />
-                    );
-                  })}
-                </div>
-              </div>
+              <ArtistMediaSlider />
             </div>
 
             {/* Right: Decorative Artist Introduction Panel */}
