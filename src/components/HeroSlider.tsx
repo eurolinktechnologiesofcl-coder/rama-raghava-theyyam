@@ -74,18 +74,18 @@ export function HeroSlider() {
           {/* Primary Actions — Full-width stacked on small mobile, inline on sm+ */}
           <div className="mt-6 sm:mt-9 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-5">
             <Link
-              to="/contact"
+              to="/gallery"
               className="group inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3.5 bg-[#D9381E] hover:bg-[#A6220E] text-[#FDF4E7] text-[11px] sm:text-xs uppercase tracking-[0.22em] shadow-[0_8px_28px_rgba(217,56,30,0.45)] transition-all duration-300"
             >
-              <span>Film &amp; Documentary Enquiry</span>
+              <span>Explore Gallery</span>
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Link>
 
             <Link
-              to="/gallery"
+              to="/about"
               className="inline-flex items-center justify-center gap-2 px-6 py-3.5 border border-[#E8A842]/70 bg-[#1C0906]/55 hover:border-[#E8A842] hover:bg-[#E8A842]/15 text-[#FDF4E7] hover:text-[#F5C76B] text-[11px] sm:text-xs uppercase tracking-[0.22em] transition-colors duration-300"
             >
-              Explore Archive
+              About Rama Raghava
             </Link>
           </div>
         </div>

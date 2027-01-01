@@ -5,8 +5,7 @@ import {
   ArrowUpRight,
   ChevronLeft,
   ChevronRight,
-  Clapperboard,
-  Film,
+  Flame,
   MapPin,
   Play,
 } from 'lucide-react';
@@ -40,7 +39,7 @@ export function HomePage() {
     <>
       <PageMeta
         title="Rama Raghava — Where Tradition Becomes Divine | Theyyam of Tulu Nadu"
-        description="Rama Raghava (Rama Nilayam, Sulliya) — Authentic Theyyam & Deyyom ritual artist portfolio from Tulu Nadu and North Malabar for cinema and documentary production."
+        description="Rama Raghava (Rama Nilayam, Sulliya) — Traditional Theyyam & Deyyom ritual performer of Tulu Nadu and North Malabar."
       />
 
       {/* 1. FULL-SECTION FIRE HERO SLIDER */}
@@ -313,16 +312,9 @@ export function HomePage() {
             </div>
 
             <div className="lg:col-span-6" data-aos="fade-up" data-aos-duration="900">
-              <p className="drop-cap font-editorial text-xl sm:text-2xl leading-[1.68] text-[#FDF4E7]/95">
+              <p className="drop-cap font-editorial text-xl sm:text-2xl leading-[1.72] text-[#FDF4E7]/95">
                 {ABOUT_THEYYAM_ARTICLE.lead}
               </p>
-
-              <blockquote className="mt-8 border-l-2 border-[#D9381E] pl-6 py-1">
-                <p className="font-editorial italic text-xl sm:text-2xl text-[#E8A842] leading-snug">
-                  “In Tulunadu, Theyyam is also known as Satyam (Truth). Theyya worship in Tulunadu
-                  is Satyopasana.”
-                </p>
-              </blockquote>
             </div>
           </div>
 
@@ -404,36 +396,36 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 5. FILM & DOCUMENTARY ENQUIRIES (With New Cinematic Fire Theyyam Image) */}
+      {/* 5. SACRED HERITAGE & ADDRESS SHOWCASE (No Film Enquiry / No Quote) */}
       <section className="py-24 lg:py-32 fire-cta-bg border-t border-[#E8A842]/25">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7" data-aos="fade-up" data-aos-duration="900">
               <div className="flex items-center gap-3 mb-4">
-                <Clapperboard className="w-4 h-4 text-[#D9381E]" />
+                <Flame className="w-4 h-4 text-[#D9381E]" />
                 <span className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842]">
-                  Chapter IV · Cinema &amp; Documentary Production
+                  Chapter IV · Living Devotion
                 </span>
               </div>
 
               <h2 className="font-ornate text-3xl sm:text-4xl lg:text-5xl text-[#FDF4E7] leading-tight">
-                For Filmmakers, Directors
+                Preserving the Sacred Flame
                 <span className="block font-editorial italic font-normal text-[#E8A842] text-4xl sm:text-5xl lg:text-6xl mt-1">
-                  &amp; Cultural Documentarians
+                  of Tulu Nadu &amp; North Malabar
                 </span>
               </h2>
 
               <p className="mt-6 text-base sm:text-lg leading-relaxed text-[#DEC6B0] max-w-2xl">
-                Bring authentic Tulu Nadu and North Malabar Theyyam performance, traditional
-                Mukhathezhuthu makeup, ceremonial headgear craftsmanship, and cultural accuracy to
-                your feature film, documentary, or photographic essay.
+                From the traditional Mukhathezhuthu brushwork and hand-woven palm-frond headgear to
+                the nocturnal Choot firelight of the Sano courtyard, every ritual honors centuries
+                of ancestral devotion.
               </p>
 
               {/* Highlighted Artist Address Card */}
-              <div className="mt-8 inline-flex items-center gap-4 px-5 py-3.5 border border-[#E8A842]/35 bg-[#1C0906]/75">
+              <div className="mt-8 inline-flex items-center gap-4 px-6 py-4 border border-[#E8A842]/40 bg-[#1C0906]/80">
                 <MapPin className="w-5 h-5 text-[#D9381E] shrink-0" />
                 <div>
-                  <span className="block font-ornate text-base text-[#FDF4E7]">
+                  <span className="block font-ornate text-lg text-[#FDF4E7]">
                     {ADDRESS_HIGHLIGHT.name}
                   </span>
                   <span className="text-xs text-[#E8A842] tracking-wide">
@@ -447,8 +439,7 @@ export function HomePage() {
                   to="/contact"
                   className="group inline-flex items-center gap-3 px-8 py-4 bg-[#D9381E] hover:bg-[#A6220E] text-[#FDF4E7] text-xs uppercase tracking-[0.24em] shadow-[0_8px_28px_rgba(217,56,30,0.4)] transition-colors duration-300"
                 >
-                  <Film className="w-4 h-4" />
-                  <span>Submit Production Enquiry</span>
+                  <span>Contact Rama Raghava</span>
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
               </div>
@@ -458,7 +449,7 @@ export function HomePage() {
               <div className="relative max-w-sm mx-auto aspect-[4/5] overflow-hidden bg-[#2F100A] film-frame">
                 <img
                   src="/images/theyyam-film-enquiries.jpg"
-                  alt="Cinematic firelit Theyyam performer amidst glowing embers for film and documentary"
+                  alt="Firelit Theyyam performer amidst glowing embers in Tulu Nadu tradition"
                   loading="lazy"
                   className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"
                 />

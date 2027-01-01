@@ -1,7 +1,5 @@
 /**
- * CENTRAL EDITABLE PORTFOLIO DATA — RAMA RAGHAVA
- * ---------------------------------------------------------------------------
- * Update the artist profile, contact details, biography, and credits below.
+ * CENTRAL DATA — RAMA RAGHAVA (Rama Nilayam, Sulliya)
  */
 
 export const SITE_META = {
@@ -9,7 +7,7 @@ export const SITE_META = {
   brandSubtitle: 'Theyyam of Tulu Nadu & North Malabar',
   heroHeading: 'Where Tradition Becomes Divine.',
   heroSubheading:
-    'Authentic firelit Theyyam & Deyyom ritual artistry of Tulu Nadu and North Malabar — presented for cinema, documentary production, and cultural archives.',
+    'Living firelit Theyyam & Deyyom ritual artistry of Tulu Nadu and North Malabar — honoring centuries of sacred tradition, chants, and devotion.',
 };
 
 export const ADDRESS_HIGHLIGHT = {
@@ -26,9 +24,9 @@ export const ARTIST_PROFILE = {
   portraitSrc: '/images/artist-portrait.jpeg',
   portraitAlt: 'Portrait of Rama Raghava wearing sacred vibhuti markings',
   shortIntro:
-    'Rooted in the sacred kavus, sanos, and tharavad shrines spanning Tulu Nadu and North Malabar, Rama Raghava presents authentic Theyyam ritual artistry—its sacred makeup, headgear, firelit movement, and living heritage—for filmmakers, documentary directors, and cultural photographers.',
+    'Rooted in the sacred kavus, sanos, and tharavad shrines spanning Tulu Nadu and North Malabar, Rama Raghava upholds the living tradition of Theyyam—its sacred makeup, ceremonial headgear, firelit movement, and ancestral devotion.',
   biographyParagraphs: [
-    'Hailing from Sulliya in Tulu Nadu, Rama Raghava upholds the living ritual heritage of Deyyom and Theyyam across the cultural continuum between the Kalyanapuram and Chandragiri rivers and into North Malabar.',
+    'Hailing from Sulliya in Tulu Nadu, Rama Raghava preserves the sacred ritual heritage of Deyyom and Theyyam across the cultural continuum between the Kalyanapuram and Chandragiri rivers and into North Malabar.',
     'Each performance demands complete physical, vocal, and spiritual immersion—from hours of natural mineral face painting (Mukhathezhuthu) and palm-frond costume crafting to the sacred firelit invocation before the shrine.',
   ],
   showcasePhotos: [
@@ -62,7 +60,7 @@ export const ARTIST_PROFILE = {
     { label: 'Address', value: 'Rama Nilayam, Sulliya' },
     { label: 'Traditional Region', value: 'Tulu Nadu & North Malabar' },
     { label: 'Primary Forms', value: 'Koragaje, Panjuruli, Kallurti, Komaraya, Pethalan' },
-    { label: 'Availability', value: 'Feature Films, Documentaries, Cultural Archives & Stills' },
+    { label: 'Sacred Centres', value: 'Sano, Mada, Kotigas, Garadis & Kavus' },
   ],
   craftPillars: [
     {
@@ -79,7 +77,7 @@ export const ARTIST_PROFILE = {
       description:
         'Hand-woven tender coconut palm fronds, crimson drapes, fresh marigold and jasmine garlands, silver anklets, and monumental circular back-halos crafted fresh for each ritual.',
       detail:
-        'The towering Prabhavali frames the performer against the night sky and firelight, creating an unmistakable silhouette for both live devotees and cinema cameras.',
+        'The towering Prabhavali frames the performer against the night sky and firelight, embodying the radiant presence of the deity in the courtyard.',
     },
     {
       numeral: 'III',
@@ -91,11 +89,11 @@ export const ARTIST_PROFILE = {
     },
     {
       numeral: 'IV',
-      title: 'Film & Documentary Collaboration',
+      title: 'Sano & Kavu Traditions',
       description:
-        'Available for feature film sequences, ethnographic documentaries, cultural consulting, costume and ritual authenticity guidance, and still photography commissions.',
+        'Performed across village sanos, tharavad shrines, kotigas, and garadis on sacred calendar dates, uniting communities in Satyopasana and ancestral reverence.',
       detail:
-        'Production teams receive complete guidance on preparation timelines, authentic natural materials, lighting around fire rituals, and respectful on-set protocols.',
+        'Every ritual follows time-honored temple protocols, percussion ensembles, and sacred firelight offerings passed through generations.',
     },
   ],
 };
@@ -103,11 +101,9 @@ export const ARTIST_PROFILE = {
 export const CONTACT_INFO = {
   name: 'Rama Raghava',
   address: 'Rama Nilayam, Sulliya',
-  email: '[your-email@domain.com]',
-  phone: '[+91 XXXXX XXXXX]',
   location: 'Rama Nilayam, Sulliya · Tulu Nadu & North Malabar',
   responseNote:
-    'For film production houses, documentary directors, line producers, and photographers. Please share your proposed shoot dates, location, and creative brief.',
+    'Connect with Rama Raghava at Rama Nilayam, Sulliya for traditional Theyyam, Kola rituals, and cultural heritage information.',
 };
 
 export interface HeroSlide {
@@ -300,11 +296,11 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'photo-9',
     src: '/images/theyyam-film-enquiries.jpg',
-    title: 'Firelit Cinema Frame',
+    title: 'Firelit Invocation in Crimson & Gold',
     category: 'Performance',
     caption:
-      'Cinematic portrait framed amidst rising smoke and glowing embers, illustrating the dramatic visual power of Theyyam for film.',
-    location: 'Documentary Cinema Frame',
+      'Theyyam performer in ornate Mudi headgear and marigold garlands illuminated amidst rising smoke and glowing embers.',
+    location: 'Tulu Nadu & North Malabar',
   },
 ];
 
@@ -312,7 +308,8 @@ export const ABOUT_THEYYAM_ARTICLE = {
   eyebrow: 'Cultural Monograph · Tulu Nadu Heritage',
   title: 'Theyyam of Tulu Nadu',
   featuredImage: '/images/theyyam-tulunadu-shrine.jpg',
-  featuredImageAlt: 'Sacred Tulu Nadu Sano shrine illuminated by brass oil lamps and burning torches at night',
+  featuredImageAlt:
+    'Sacred Tulu Nadu Sano shrine illuminated by brass oil lamps and burning torches at night',
   sourceUrl:
     'https://polika.co.in/en/article/kerala/culture/theyyam/theyyam-articles/theyyam-of-tulu-nadu/',
   sourceLabel: 'Polika — Theyyam of Tulu Nadu',

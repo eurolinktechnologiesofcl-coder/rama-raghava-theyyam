@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Expand, Film, MapPin } from 'lucide-react';
+import { ArrowRight, Expand, MapPin } from 'lucide-react';
 import { Lightbox } from '../components/Lightbox';
 import { PageMeta } from '../components/PageMeta';
 import { ABOUT_THEYYAM_ARTICLE, ARTIST_PROFILE, type GalleryPhoto } from '../data/siteData';
@@ -157,7 +157,7 @@ export function AboutPage() {
           <div className="lg:col-span-6" data-aos="fade-up" data-aos-duration="850">
             <div className="ornate-panel p-8 h-full">
               <h3 className="text-[11px] uppercase tracking-[0.28em] text-[#E8A842] font-sans mb-5">
-                Artist Profile &amp; Production Dossier
+                Artist Profile &amp; Lineage Details
               </h3>
               <dl className="divide-y divide-[#E8A842]/15 text-sm">
                 {ARTIST_PROFILE.editableDetails.map((item) => (
@@ -314,14 +314,13 @@ export function AboutPage() {
 
               <div className="mt-8 pt-6 border-t border-[#E8A842]/20 flex flex-wrap items-center justify-between gap-4">
                 <span className="text-xs uppercase tracking-[0.22em] text-[#DEC6B0]">
-                  Available for Cinema &amp; Documentaries
+                  Rama Nilayam, Sulliya · Tulu Nadu
                 </span>
                 <Link
                   to="/contact"
                   className="group inline-flex items-center gap-3 px-6 py-3 bg-[#D9381E] hover:bg-[#A6220E] text-[#FDF4E7] text-xs uppercase tracking-[0.24em] transition-colors"
                 >
-                  <Film className="w-4 h-4" />
-                  <span>Enquire for Film Shoot</span>
+                  <span>Contact Artist</span>
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>

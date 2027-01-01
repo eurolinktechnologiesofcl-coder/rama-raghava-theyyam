@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
-import { Mail, MapPin, Phone } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import { CONTACT_INFO, SITE_META } from '../data/siteData';
 
 export function Footer() {
   return (
     <footer className="bg-[#150604] border-t border-[#E8A842]/25 text-[#DEC6B0]">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 py-16 lg:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
+      <div className="max-w-7xl mx-auto px-6 lg:px-10 py-14 lg:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
           {/* Brand Column */}
           <div className="md:col-span-5">
             <Link to="/" className="inline-block">
@@ -17,15 +17,15 @@ export function Footer() {
                 {SITE_META.brandSubtitle}
               </span>
             </Link>
-            <p className="mt-5 text-sm leading-relaxed max-w-sm text-[#DEC6B0]">
-              Authentic Theyyam &amp; Deyyom ritual artistry presented for cinema, documentary
-              filmmaking, and cultural archival collaborations across Tulu Nadu and North Malabar.
+            <p className="mt-4 text-sm leading-relaxed max-w-sm text-[#DEC6B0]">
+              Traditional Theyyam &amp; Deyyom ritual artistry rooted in the sacred shrines and
+              living cultural heritage of Tulu Nadu and North Malabar.
             </p>
           </div>
 
           {/* Navigation Column */}
           <div className="md:col-span-3">
-            <h3 className="text-[11px] uppercase tracking-[0.28em] text-[#E8A842] font-sans mb-5">
+            <h3 className="text-[11px] uppercase tracking-[0.28em] text-[#E8A842] font-sans mb-4">
               Navigation
             </h3>
             <ul className="space-y-3 text-sm">
@@ -46,42 +46,36 @@ export function Footer() {
               </li>
               <li>
                 <Link to="/contact" className="hover:text-[#FDF4E7] transition-colors">
-                  Film &amp; Documentary Enquiries
+                  Contact
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Production Contact Column */}
+          {/* Address Column (No Phone / No Email) */}
           <div className="md:col-span-4">
-            <h3 className="text-[11px] uppercase tracking-[0.28em] text-[#E8A842] font-sans mb-5">
-              Production Contact
+            <h3 className="text-[11px] uppercase tracking-[0.28em] text-[#E8A842] font-sans mb-4">
+              Address
             </h3>
-            <ul className="space-y-3.5 text-sm">
-              <li className="text-[#FDF4E7] font-editorial text-xl">{CONTACT_INFO.name}</li>
-              <li className="flex items-start gap-3">
+            <div className="space-y-2 text-sm">
+              <p className="text-[#FDF4E7] font-editorial text-2xl">{CONTACT_INFO.name}</p>
+              <p className="flex items-start gap-2.5 text-[#FDF4E7]/90">
                 <MapPin className="w-4 h-4 text-[#E8A842] shrink-0 mt-0.5" />
                 <span>{CONTACT_INFO.address}</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-[#E8A842] shrink-0" />
-                <span>{CONTACT_INFO.email}</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-[#E8A842] shrink-0" />
-                <span>{CONTACT_INFO.phone}</span>
-              </li>
-            </ul>
+              </p>
+              <p className="text-xs uppercase tracking-[0.2em] text-[#DEC6B0]/85 pl-6">
+                Tulu Nadu &amp; North Malabar
+              </p>
+            </div>
           </div>
         </div>
 
-        <div className="mt-14 pt-6 border-t border-[#E8A842]/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#DEC6B0]/75">
+        <div className="mt-12 pt-6 border-t border-[#E8A842]/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#DEC6B0]/75">
           <p>
-            © {new Date().getFullYear()} {SITE_META.brandTitle} · {CONTACT_INFO.address}. Cultural
-            heritage of Tulu Nadu &amp; North Malabar.
+            © {new Date().getFullYear()} {SITE_META.brandTitle} · {CONTACT_INFO.address}
           </p>
-          <p className="italic font-editorial text-sm text-[#E8A842]/90">
-            “Where Tradition Becomes Divine.”
+          <p className="text-[11px] uppercase tracking-[0.22em] text-[#E8A842]/80">
+            Tulu Nadu &amp; North Malabar
           </p>
         </div>
       </div>
