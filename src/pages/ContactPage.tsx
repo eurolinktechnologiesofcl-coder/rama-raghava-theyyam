@@ -69,7 +69,7 @@ export function ContactPage() {
             <div className="relative max-w-md mx-auto aspect-[4/5] overflow-hidden bg-[#230B07] film-frame">
               <img
                 src="/images/contact-theyyam-lamp.jpg"
-                alt="Theyyam performer standing beside a lit brass Nilavilakku temple oil lamp"
+                alt="Theyyam performer beside a glowing brass Nilavilakku oil lamp at a stone shrine"
                 className="w-full h-full object-cover object-top"
               />
               <span className="pointer-events-none absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#E8A842]/80" />
