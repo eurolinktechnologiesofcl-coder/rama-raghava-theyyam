@@ -60,10 +60,10 @@ export function HeroSlider() {
             </span>
           </div>
 
-          <h1 className="font-ornate text-[2rem] sm:text-5xl lg:text-6xl xl:text-[4.5rem] leading-[1.12] tracking-[0.015em] text-[#FDF4E7] drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)]">
-            Where Tradition
-            <span className="block font-editorial italic font-normal text-[#E8A842] text-[2.45rem] sm:text-6xl lg:text-7xl xl:text-[5.25rem] mt-0.5 sm:mt-1 tracking-normal drop-shadow-[0_2px_28px_rgba(217,56,30,0.55)]">
-              Becomes Divine.
+          <h1 className="font-ornate text-[2rem] sm:text-5xl lg:text-6xl xl:text-[4.25rem] leading-[1.12] tracking-[0.015em] text-[#FDF4E7] drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)]">
+            Theyyams of
+            <span className="block font-editorial italic font-normal text-[#E8A842] text-[2.45rem] sm:text-6xl lg:text-7xl xl:text-[5rem] mt-0.5 sm:mt-1 tracking-normal drop-shadow-[0_2px_28px_rgba(217,56,30,0.55)]">
+              Tulunadu
             </span>
           </h1>
 
