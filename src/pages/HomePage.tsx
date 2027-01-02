@@ -31,7 +31,7 @@ export function HomePage() {
     <>
       <PageMeta
         title="Raghava Rama — Theiyams of Tulunadu | Rama Kalepadi"
-        description="Raghava Rama — Traditional Theiyam & Deyyom ritual performer Rama Kalepadi from Rama Nilayam, Sulliya, Tulu Nadu."
+        description="Raghava Rama — Traditional Theiyam ritual performer Rama Kalepadi from Rama Nilayam, Sulliya, Tulu Nadu."
       />
 
       {/* 1. FULL-SECTION FIRE HERO SLIDER */}

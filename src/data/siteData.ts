@@ -10,7 +10,7 @@ export const SITE_META = {
   brandSubtitle: 'Theiyam of Tulu Nadu',
   heroHeading: 'Theiyams of Tulunadu',
   heroSubheading:
-    'Deyyam is a very important performing art in Tulunadu. The centers of Deyyam are Sano, Mada, Kotiga, and Garadikal. The Tulu people share their sorrows with devotion in front of Deyyam. Deyyams are the representatives of God.',
+    'Theiyam is a very important performing art in Tulunadu. The centers of Theiyam are Sano, Mada, Kotiga, and Garadikal. The Tulu people share their sorrows with devotion in front of Theiyam. Theiyams are the representatives of God.',
 };
 
 export const ADDRESS_HIGHLIGHT = {
@@ -22,14 +22,14 @@ export const ADDRESS_HIGHLIGHT = {
 
 export const ARTIST_PROFILE = {
   displayName: 'Rama Kalepadi',
-  roleTitle: 'Traditional Theiyam & Deyyom Ritual Performer',
+  roleTitle: 'Traditional Theiyam & Kola Ritual Performer',
   region: 'Rama Nilayam, Sulliya · Tulu Nadu',
   portraitSrc: `/images/artist-portrait.jpeg?${MEDIA_VERSION}`,
   portraitAlt: 'Portrait of Rama Kalepadi wearing sacred vibhuti markings',
   shortIntro:
     'Rooted in the sacred sanos, madas, kotigas, and garadis of Tulu Nadu, Rama Kalepadi upholds the living tradition of Theiyam—its sacred makeup, ceremonial headgear, firelit movement, and ancestral devotion.',
   biographyParagraphs: [
-    'Hailing from Sulliya in Tulu Nadu, Rama Kalepadi preserves the sacred ritual heritage of Deyyom and Theiyam across the cultural continuum between the Kalyanapuram and Chandragiri rivers.',
+    'Hailing from Sulliya in Tulu Nadu, Rama Kalepadi preserves the sacred ritual heritage of Theiyam across the cultural continuum between the Kalyanapuram and Chandragiri rivers.',
     'Each performance demands complete physical, vocal, and spiritual immersion—from hours of natural mineral face painting (Mukhathezhuthu) and palm-frond costume crafting to the sacred firelit invocation before the shrine.',
   ],
   showcasePhotos: [
@@ -96,7 +96,7 @@ export const ARTIST_PROFILE = {
       description:
         'Sacred invocation chants, percussion-led rhythms, and disciplined footwork that carry centuries of oral mythology across Tulu Nadu.',
       detail:
-        'From measured introductory chants to high-intensity firelit sequences, every step and gesture honors the living grammar of Deyyom and Kaliyattam.',
+        'From measured introductory chants to high-intensity firelit sequences, every step and gesture honors the living grammar of Theiyam and Kaliyattam.',
     },
     {
       numeral: 'IV',
@@ -137,7 +137,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     id: 'slide-2',
     src: `/images/hero-theyyam-fire-2.jpg?${MEDIA_VERSION}`,
     alt: 'Traditional Theiyam performer in crimson vestments and crown during night ritual',
-    caption: 'Rising embers and crimson vestments in the living tradition of Deyyom',
+    caption: 'Rising embers and crimson vestments in the living tradition of Theiyam',
     tag: 'Living Heritage',
   },
   {
@@ -278,9 +278,9 @@ export const ABOUT_THEYYAM_ARTICLE = {
   sections: [
     {
       id: 'centres',
-      shortTitle: 'Deyyom & Sacred Centres',
-      heading: 'Deyyom & Sacred Centres',
-      body: 'Theiyam is a ritual art of great importance in Tulunad. Theiyam is called Deyyom in Tulu land. The shrines where Theiyam is held are called Sano (Place) in Tulu. In some places Theiyam performance areas are also called Mada. Kotigas and Garadis (Kalaris) attached to Tharavats are also Theiyatta centres.',
+      shortTitle: 'Theiyam & Sacred Centres',
+      heading: 'Theiyam & Sacred Centres',
+      body: 'Theiyam is a ritual art of great importance in Tulunad. The shrines where Theiyam is held are called Sano (Place) in Tulu. In some places Theiyam performance areas are also called Mada. Kotigas and Garadis (Kalaris) attached to Tharavats are also Theiyatta centres.',
     },
     {
       id: 'satyam',
