@@ -23,7 +23,7 @@ export function HeroSlider() {
 
   return (
     <section
-      aria-label="Featured Theyyam Fire Ritual Hero"
+      aria-label="Featured Theiyam Fire Ritual Hero"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       className="relative min-h-[100svh] w-full pt-24 pb-8 sm:pt-28 sm:pb-12 lg:pt-20 lg:pb-0 bg-[#1C0906] overflow-hidden flex items-end lg:items-center"
@@ -60,8 +60,8 @@ export function HeroSlider() {
             </span>
           </div>
 
-          <h1 className="font-ornate text-[2rem] sm:text-5xl lg:text-6xl xl:text-[4.25rem] leading-[1.12] tracking-[0.015em] text-[#FDF4E7] drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)]">
-            Theyyams of
+          <h1 className="font-ornate text-[2rem] sm:text-5xl lg:text-6xl xl:text-[4.25rem] leading-[1.12] tracking-[0.04em] text-[#FDF4E7] drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)]">
+            Theiyams of
             <span className="block font-editorial italic font-normal text-[#E8A842] text-[2.45rem] sm:text-6xl lg:text-7xl xl:text-[5rem] mt-0.5 sm:mt-1 tracking-normal drop-shadow-[0_2px_28px_rgba(217,56,30,0.55)]">
               Tulunadu
             </span>

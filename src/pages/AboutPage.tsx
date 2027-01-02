@@ -2,15 +2,12 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Expand, MapPin } from 'lucide-react';
 import { ArtistMediaSlider } from '../components/ArtistMediaSlider';
+import { ArtistVideoSection } from '../components/ArtistVideoSection';
 import { Lightbox } from '../components/Lightbox';
 import { PageMeta } from '../components/PageMeta';
 import { ABOUT_THEYYAM_ARTICLE, ARTIST_PROFILE, type GalleryPhoto } from '../data/siteData';
 
-const ABOUT_ONLY_IMAGES = ARTIST_PROFILE.showcasePhotos.filter(
-  (item) => item.mediaType === 'image'
-);
-
-const ABOUT_LIGHTBOX_PHOTOS: GalleryPhoto[] = ABOUT_ONLY_IMAGES.map((item) => ({
+const ABOUT_LIGHTBOX_PHOTOS: GalleryPhoto[] = ARTIST_PROFILE.showcasePhotos.map((item) => ({
   id: item.id,
   src: item.src,
   title: item.title,
@@ -29,7 +26,7 @@ export function AboutPage() {
     <>
       <PageMeta
         title="About Rama Kalepadi — Raghava Rama"
-        description="Meet Rama Kalepadi of Rama Nilayam, Sulliya — authentic Theyyam & Kola ritual performer from Tulu Nadu."
+        description="Meet Rama Kalepadi of Rama Nilayam, Sulliya — authentic Theiyam & Kola ritual performer from Tulu Nadu."
       />
 
       {/* Compact Decorative Header */}
@@ -59,20 +56,16 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* SECTION 1 (Compact): Interactive Portrait + Video Stage & Biography */}
+      {/* SECTION 1 (Compact): Interactive 3-Photo Stage & Biography */}
       <section className="py-16 lg:py-20 fire-section-warm">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          {/* Interactive Photos + Ritual Video Stage */}
           <div className="lg:col-span-5" data-aos="fade-right" data-aos-duration="900">
             <ArtistMediaSlider
               maxWidthClass="max-w-sm mx-auto"
-              onOpenImageLightbox={(idx) => {
-                if (idx < ABOUT_LIGHTBOX_PHOTOS.length) setLightboxIndex(idx);
-              }}
+              onOpenImageLightbox={(idx) => setLightboxIndex(idx)}
             />
           </div>
 
-          {/* Right: Ornate Biography Card */}
           <div className="lg:col-span-7" data-aos="fade-up" data-aos-duration="900">
             <div className="ornate-panel p-8 sm:p-10">
               <p className="text-xs uppercase tracking-[0.26em] text-[#D9381E] mb-2">
@@ -99,7 +92,7 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* SECTION 2 (Dedicated Decorative Dossier): Profile Sheet + Cultural Lineage */}
+      {/* SECTION 2: Profile Dossier + Cultural Lineage */}
       <section className="py-16 lg:py-20 fire-section-deep border-t border-[#E8A842]/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           <div className="lg:col-span-6" data-aos="fade-up" data-aos-duration="850">
@@ -134,9 +127,7 @@ export function AboutPage() {
                 <p className="text-[11px] uppercase tracking-[0.28em] text-[#E8A842] mb-3">
                   Sacred Lineage
                 </p>
-                <h3 className="font-editorial text-3xl text-[#FDF4E7]">
-                  Rooted in Tulu Nadu
-                </h3>
+                <h3 className="font-editorial text-3xl text-[#FDF4E7]">Rooted in Tulu Nadu</h3>
                 <div className="h-[1px] w-16 bg-[#D9381E] my-5" />
                 <p className="text-sm sm:text-base leading-[1.85] text-[#DEC6B0]">
                   {ABOUT_THEYYAM_ARTICLE.sections[0].body}
@@ -150,7 +141,7 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* SECTION 3: Photos & Performance Video Showcase (All 3 Photos + Live Video Together) */}
+      {/* SECTION 3: Three-Image Performance Triptych */}
       <section className="py-16 lg:py-24 fire-section-warm border-t border-[#E8A842]/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="text-center max-w-2xl mx-auto" data-aos="fade-up" data-aos-duration="850">
@@ -158,61 +149,50 @@ export function AboutPage() {
               The Artist &amp; His Kola
             </p>
             <h2 className="font-ornate text-3xl sm:text-4xl lg:text-5xl text-[#FDF4E7]">
-              Moments of Transformation
+              Three Moments of Transformation
             </h2>
             <div className="ornament-rule max-w-xs mx-auto mt-5">
               <span className="text-[#E8A842] text-xs">❖</span>
             </div>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
             {ARTIST_PROFILE.showcasePhotos.map((item, idx) => (
               <figure
                 key={item.id}
                 data-aos="zoom-in"
-                data-aos-delay={idx * 90}
+                data-aos-delay={idx * 100}
                 data-aos-duration="900"
                 className="group ornate-panel overflow-hidden flex flex-col p-3"
               >
-                {item.mediaType === 'video' && item.videoSrc ? (
-                  <div className="relative w-full aspect-[2/3] overflow-hidden bg-[#140503]">
-                    <video
-                      src={item.videoSrc}
-                      poster={item.src}
-                      controls
-                      playsInline
-                      controlsList="nodownload"
-                      className="w-full h-full object-cover"
-                    />
+                <button
+                  type="button"
+                  onClick={() => setLightboxIndex(idx)}
+                  className="relative block w-full aspect-[2/3] overflow-hidden focus:outline-none"
+                  aria-label={`Open ${item.title} in lightbox`}
+                >
+                  <img
+                    src={item.src}
+                    alt={item.title}
+                    width={683}
+                    height={1024}
+                    loading="lazy"
+                    className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-[#1C0906]/0 group-hover:bg-[#1C0906]/35 transition-colors duration-500 flex items-center justify-center">
+                    <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 rounded-full border border-[#E8A842] bg-[#1C0906]/80 text-[#FDF4E7] flex items-center justify-center">
+                      <Expand className="w-5 h-5" />
+                    </span>
                   </div>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={() => setLightboxIndex(idx)}
-                    className="relative block w-full aspect-[2/3] overflow-hidden focus:outline-none"
-                    aria-label={`Open ${item.title} in lightbox`}
-                  >
-                    <img
-                      src={item.src}
-                      alt={item.title}
-                      width={683}
-                      height={1024}
-                      loading="lazy"
-                      className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-[#1C0906]/0 group-hover:bg-[#1C0906]/35 transition-colors duration-500 flex items-center justify-center">
-                      <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 rounded-full border border-[#E8A842] bg-[#1C0906]/80 text-[#FDF4E7] flex items-center justify-center">
-                        <Expand className="w-5 h-5" />
-                      </span>
-                    </div>
-                  </button>
-                )}
+                </button>
                 <figcaption className="p-4 flex-1 flex flex-col">
                   <span className="text-[10px] uppercase tracking-[0.26em] text-[#E8A842]">
                     {item.label}
                   </span>
-                  <h3 className="mt-1.5 font-editorial text-xl text-[#FDF4E7]">{item.title}</h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#DEC6B0]">{item.caption}</p>
+                  <h3 className="mt-1.5 font-editorial text-2xl text-[#FDF4E7]">{item.title}</h3>
+                  <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#DEC6B0]">
+                    {item.caption}
+                  </p>
                 </figcaption>
               </figure>
             ))}
@@ -221,7 +201,7 @@ export function AboutPage() {
       </section>
 
       {/* SECTION 4: Interactive Craft & Ritual Explorer */}
-      <section className="py-16 lg:py-24 fire-section-deep border-t border-[#E8A842]/20">
+      <section className="py-16 lg:py-24 fire-section-warm border-t border-[#E8A842]/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="max-w-3xl" data-aos="fade-up" data-aos-duration="850">
             <p className="text-[11px] uppercase tracking-[0.3em] text-[#E8A842] mb-3">
@@ -293,6 +273,9 @@ export function AboutPage() {
           </div>
         </div>
       </section>
+
+      {/* SECTION 5 (LAST SECTION): Standalone Artist Performance Video */}
+      <ArtistVideoSection />
 
       <Lightbox
         photos={ABOUT_LIGHTBOX_PHOTOS}

@@ -50,7 +50,7 @@ export function Navbar() {
         <Link
           to="/"
           className="group flex flex-col leading-none focus:outline-none"
-          aria-label="Theyyam Artist Portfolio Home"
+          aria-label="Theiyam Artist Portfolio Home"
         >
           <span className="font-ornate text-xl sm:text-2xl tracking-[0.14em] text-[#FDF4E7] group-hover:text-[#E8A842] transition-colors duration-300">
             {SITE_META.brandTitle}

@@ -11,7 +11,7 @@
   --color-vermilion: #D9381E;
   --color-vermilion-deep: #A6220E;
 
-  --font-ornate: "Cinzel Decorative", "Cormorant Garamond", Georgia, serif;
+  --font-ornate: "Cinzel", "Cormorant Garamond", Georgia, serif;
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
@@ -22,25 +22,35 @@
     background-color: #1C0906;
     color: #FDF4E7;
     font-family: var(--font-sans);
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0, "dlig" 0, "clig" 0, "calt" 0;
   }
 
   body {
     overflow-x: hidden;
     background-color: #1C0906;
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0, "dlig" 0, "clig" 0, "calt" 0;
   }
 
   h1, h2, h3, h4 {
     font-family: var(--font-serif);
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0, "dlig" 0, "clig" 0, "calt" 0;
   }
 }
 
-/* Monumental artistic typography treatments */
+/* Monumental artistic typography treatments (strictly no conjoined H+E ligatures) */
 .font-ornate {
   font-family: var(--font-ornate);
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "dlig" 0, "clig" 0, "calt" 0;
 }
 
 .font-editorial {
   font-family: var(--font-serif);
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "dlig" 0, "clig" 0, "calt" 0;
 }
 
 /* Sacred Theyyam Firelight & Torchlight (Choot / Agni) atmospheric surfaces */

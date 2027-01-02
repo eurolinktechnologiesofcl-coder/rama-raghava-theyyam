@@ -7,7 +7,7 @@ export function ContactPage() {
     <>
       <PageMeta
         title="Contact — Raghava Rama | Rama Nilayam, Sulliya"
-        description="Raghava Rama, Rama Nilayam, Sulliya — Theyyam of Tulu Nadu."
+        description="Raghava Rama, Rama Nilayam, Sulliya — Theiyam of Tulu Nadu."
       />
 
       {/* Page Header */}
@@ -68,8 +68,8 @@ export function ContactPage() {
           <div className="lg:col-span-6" data-aos="zoom-in" data-aos-duration="900">
             <div className="relative max-w-md mx-auto aspect-[4/5] overflow-hidden bg-[#230B07] film-frame">
               <img
-                src="/images/contact-theyyam-lamp.jpg?v5"
-                alt="Traditional Theyyam ritual photograph — Raghava Rama, Rama Nilayam, Sulliya"
+                src="/images/contact-theyyam-lamp.jpg?v6"
+                alt="Traditional Theiyam ritual photograph — Raghava Rama, Rama Nilayam, Sulliya"
                 className="w-full h-full object-cover object-top"
               />
               <span className="pointer-events-none absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#E8A842]/80" />

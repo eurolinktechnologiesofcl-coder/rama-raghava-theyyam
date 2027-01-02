@@ -18,7 +18,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed max-w-sm text-[#DEC6B0]">
-              Traditional Theyyam &amp; Deyyom ritual artistry rooted in the sacred shrines and
+              Traditional Theiyam &amp; Deyyom ritual artistry rooted in the sacred shrines and
               living cultural heritage of Tulu Nadu.
             </p>
           </div>
