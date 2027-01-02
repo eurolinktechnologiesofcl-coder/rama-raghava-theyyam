@@ -26,7 +26,7 @@ export function AboutPage() {
     <>
       <PageMeta
         title="About Rama Kalepadi — Raghava Rama"
-        description="Meet Rama Kalepadi of Rama Nilayam, Sulliya — authentic Theiyam & Kola ritual performer from Tulu Nadu."
+        description="Meet Rama Kalepadi of Rama Nilayam, Sulliya — authentic Theyyam & Kola ritual performer from Tulu Nadu."
       />
 
       {/* Compact Decorative Header */}

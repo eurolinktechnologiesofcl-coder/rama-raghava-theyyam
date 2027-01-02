@@ -30,8 +30,8 @@ export function HomePage() {
   return (
     <>
       <PageMeta
-        title="Raghava Rama — Theiyams of Tulunadu | Rama Kalepadi"
-        description="Raghava Rama — Traditional Theiyam ritual performer Rama Kalepadi from Rama Nilayam, Sulliya, Tulu Nadu."
+        title="Raghava Rama — Theyyams of Tulunadu | Rama Kalepadi"
+        description="Raghava Rama — Traditional Theyyam ritual performer Rama Kalepadi from Rama Nilayam, Sulliya, Tulu Nadu."
       />
 
       {/* 1. FULL-SECTION FIRE HERO SLIDER */}
@@ -50,7 +50,7 @@ export function HomePage() {
                 Chapter I · Sacred Forms
               </p>
               <h2 className="font-ornate text-3xl sm:text-4xl lg:text-5xl text-[#FDF4E7]">
-                Types of Theiyam
+                Types of Theyyam
               </h2>
               <p className="mt-4 text-base text-[#DEC6B0] leading-relaxed">
                 Select any ritual form below to watch the performance video directly in the cinema
@@ -93,7 +93,7 @@ export function HomePage() {
                 >
                   <img
                     src={item.thumbnailSrc}
-                    alt={`${item.title} — Theiyam ritual performance`}
+                    alt={`${item.title} — Theyyam ritual performance`}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -175,7 +175,7 @@ export function HomePage() {
             <div
               className="flex flex-wrap gap-2.5 border-b border-[#E8A842]/25 pb-5"
               role="tablist"
-              aria-label="Theiyam of Tulu Nadu Chapters"
+              aria-label="Theyyam of Tulu Nadu Chapters"
             >
               {ABOUT_THEYYAM_ARTICLE.sections.map((sec, idx) => {
                 const isActive = sec.id === activeChapter.id;
@@ -301,7 +301,7 @@ export function HomePage() {
               <div className="relative max-w-sm mx-auto aspect-[4/5] overflow-hidden bg-[#2F100A] film-frame">
                 <img
                   src="/images/theyyam-film-enquiries.jpg?v6"
-                  alt="Firelit Theiyam performer amidst glowing embers in Tulu Nadu tradition"
+                  alt="Firelit Theyyam performer amidst glowing embers in Tulu Nadu tradition"
                   loading="lazy"
                   className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"
                 />

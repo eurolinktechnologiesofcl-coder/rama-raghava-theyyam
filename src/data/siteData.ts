@@ -7,10 +7,10 @@ export const MEDIA_VERSION = 'v6';
 
 export const SITE_META = {
   brandTitle: 'Raghava Rama',
-  brandSubtitle: 'Theiyam of Tulu Nadu',
-  heroHeading: 'Theiyams of Tulunadu',
+  brandSubtitle: 'Theyyam of Tulu Nadu',
+  heroHeading: 'Theyyams of Tulunadu',
   heroSubheading:
-    'Theiyam is a very important performing art in Tulunadu. The centers of Theiyam are Sano, Mada, Kotiga, and Garadikal. The Tulu people share their sorrows with devotion in front of Theiyam. Theiyams are the representatives of God.',
+    'Theyyam is a very important performing art in Tulunadu. The centers of Theyyam are Sano, Mada, Kotiga, and Garadikal. The Tulu people share their sorrows with devotion in front of Theyyam. Theyyams are the representatives of God.',
 };
 
 export const ADDRESS_HIGHLIGHT = {
@@ -22,14 +22,14 @@ export const ADDRESS_HIGHLIGHT = {
 
 export const ARTIST_PROFILE = {
   displayName: 'Rama Kalepadi',
-  roleTitle: 'Traditional Theiyam & Kola Ritual Performer',
+  roleTitle: 'Traditional Theyyam & Kola Ritual Performer',
   region: 'Rama Nilayam, Sulliya · Tulu Nadu',
   portraitSrc: `/images/artist-portrait.jpeg?${MEDIA_VERSION}`,
   portraitAlt: 'Portrait of Rama Kalepadi wearing sacred vibhuti markings',
   shortIntro:
-    'Rooted in the sacred sanos, madas, kotigas, and garadis of Tulu Nadu, Rama Kalepadi upholds the living tradition of Theiyam—its sacred makeup, ceremonial headgear, firelit movement, and ancestral devotion.',
+    'Rooted in the sacred sanos, madas, kotigas, and garadis of Tulu Nadu, Rama Kalepadi upholds the living tradition of Theyyam—its sacred makeup, ceremonial headgear, firelit movement, and ancestral devotion.',
   biographyParagraphs: [
-    'Hailing from Sulliya in Tulu Nadu, Rama Kalepadi preserves the sacred ritual heritage of Theiyam across the cultural continuum between the Kalyanapuram and Chandragiri rivers.',
+    'Hailing from Sulliya in Tulu Nadu, Rama Kalepadi preserves the sacred ritual heritage of Theyyam across the cultural continuum between the Kalyanapuram and Chandragiri rivers.',
     'Each performance demands complete physical, vocal, and spiritual immersion—from hours of natural mineral face painting (Mukhathezhuthu) and palm-frond costume crafting to the sacred firelit invocation before the shrine.',
   ],
   showcasePhotos: [
@@ -62,7 +62,7 @@ export const ARTIST_PROFILE = {
     eyebrow: 'Ritual Performance Film',
     title: 'Rama Kalepadi in Sacred Performance',
     subtitle:
-      'Witness the living rhythm, ceremonial attire, and devotional energy of traditional Tulu Nadu Theiyam performed by Rama Kalepadi.',
+      'Witness the living rhythm, ceremonial attire, and devotional energy of traditional Tulu Nadu Theyyam performed by Rama Kalepadi.',
     videoSrc: `/videos/artist-performance.mp4?${MEDIA_VERSION}`,
     posterSrc: `/videos/poster-artist.jpg?${MEDIA_VERSION}`,
   },
@@ -96,7 +96,7 @@ export const ARTIST_PROFILE = {
       description:
         'Sacred invocation chants, percussion-led rhythms, and disciplined footwork that carry centuries of oral mythology across Tulu Nadu.',
       detail:
-        'From measured introductory chants to high-intensity firelit sequences, every step and gesture honors the living grammar of Theiyam and Kaliyattam.',
+        'From measured introductory chants to high-intensity firelit sequences, every step and gesture honors the living grammar of Theyyam and Kaliyattam.',
     },
     {
       numeral: 'IV',
@@ -114,7 +114,7 @@ export const CONTACT_INFO = {
   address: 'Rama Nilayam, Sulliya',
   location: 'Rama Nilayam, Sulliya · Tulu Nadu',
   responseNote:
-    'Connect with Raghava Rama at Rama Nilayam, Sulliya for traditional Theiyam, Kola rituals, and cultural heritage information.',
+    'Connect with Raghava Rama at Rama Nilayam, Sulliya for traditional Theyyam, Kola rituals, and cultural heritage information.',
 };
 
 export interface HeroSlide {
@@ -129,21 +129,21 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-1',
     src: `/images/hero-theyyam-fire-1.jpg?${MEDIA_VERSION}`,
-    alt: 'Sacred Theiyam ritual performance illuminated by firelight at night in Tulu Nadu',
+    alt: 'Sacred Theyyam ritual performance illuminated by firelight at night in Tulu Nadu',
     caption: 'Sacred firelit invocation in the shrine courtyard — Tulu Nadu',
     tag: 'Sacred Agni Ritual',
   },
   {
     id: 'slide-2',
     src: `/images/hero-theyyam-fire-2.jpg?${MEDIA_VERSION}`,
-    alt: 'Traditional Theiyam performer in crimson vestments and crown during night ritual',
-    caption: 'Rising embers and crimson vestments in the living tradition of Theiyam',
+    alt: 'Traditional Theyyam performer in crimson vestments and crown during night ritual',
+    caption: 'Rising embers and crimson vestments in the living tradition of Theyyam',
     tag: 'Living Heritage',
   },
   {
     id: 'slide-3',
     src: `/images/hero-theyyam-fire-3.jpg?${MEDIA_VERSION}`,
-    alt: 'Theiyam performer in traditional crown and garlands illuminated at night amidst devotees',
+    alt: 'Theyyam performer in traditional crown and garlands illuminated at night amidst devotees',
     caption: 'Nocturnal shrine invocation in Tulu Nadu',
     tag: 'Tulu Nadu Sano',
   },
@@ -162,7 +162,7 @@ export interface TheyyamTypeItem {
 }
 
 /**
- * Exact 5 Types of Theiyam in the user-specified order:
+ * Exact 5 Types of Theyyam in the user-specified order:
  * 1. Koragaje  2. Panjuruli  3. Kallurti  4. Komaraya  5. Pethalan
  * All videos are hosted locally as clean MP4s (zero YouTube/Instagram branding).
  */
@@ -217,7 +217,7 @@ export const THEYYAM_TYPES: TheyyamTypeItem[] = [
     id: 'pethalan',
     number: '05',
     title: 'Pethalan',
-    subtitle: 'Traditional Tulu Nadan Theiyam',
+    subtitle: 'Traditional Tulu Nadan Theyyam',
     description:
       'An ancient ritual form rooted in the sacred performance traditions of Tulu Nadu, preserving distinctive drum rhythms, traditional face painting, and ceremonial choreography.',
     videoSrc: `/videos/pethalan.mp4?${MEDIA_VERSION}`,
@@ -267,38 +267,38 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
 
 export const ABOUT_THEYYAM_ARTICLE = {
   eyebrow: 'Cultural Monograph · Tulu Nadu Heritage',
-  title: 'Theiyam of Tulu Nadu',
+  title: 'Theyyam of Tulu Nadu',
   featuredImage: `/images/theyyam-tulunadu-shrine.jpg?${MEDIA_VERSION}`,
-  featuredImageAlt: 'Authentic Theiyam performer in traditional crimson headdress and sacred sword',
+  featuredImageAlt: 'Authentic Theyyam performer in traditional crimson headdress and sacred sword',
   sourceUrl:
     'https://polika.co.in/en/article/kerala/culture/theyyam/theyyam-articles/theyyam-of-tulu-nadu/',
-  sourceLabel: 'Polika — Theiyam of Tulu Nadu',
+  sourceLabel: 'Polika — Theyyam of Tulu Nadu',
   lead:
     'Tulunad is a region of land situated on the western side of the Western Ghats, on the south side of the Kalyanapuram river flowing through the northern part of Udupi district in present-day Karnataka state and on the north side of Chandragiri river in Kasaragod district in present-day Kerala state. Tulu language is the mother tongue of the people of this region, carrying an unbreakable cultural and spiritual heritage.',
   sections: [
     {
       id: 'centres',
-      shortTitle: 'Theiyam & Sacred Centres',
-      heading: 'Theiyam & Sacred Centres',
-      body: 'Theiyam is a ritual art of great importance in Tulunad. The shrines where Theiyam is held are called Sano (Place) in Tulu. In some places Theiyam performance areas are also called Mada. Kotigas and Garadis (Kalaris) attached to Tharavats are also Theiyatta centres.',
+      shortTitle: 'Theyyam & Sacred Centres',
+      heading: 'Theyyam & Sacred Centres',
+      body: 'Theyyam is a ritual art of great importance in Tulunad. The shrines where Theyyam is held are called Sano (Place) in Tulu. In some places Theyyam performance areas are also called Mada. Kotigas and Garadis (Kalaris) attached to Tharavats are also Theyyatta centres.',
     },
     {
       id: 'satyam',
       shortTitle: 'Satyam & Satyopasana',
       heading: 'Satyam & Satyopasana',
-      body: 'In Tulunadu, Theiyam is also known as Satyam (Truth). Theiya worship in Tulunadu is Satyopasana. Kumbala Nadi is addressed as Satya Seema. Tuluvars share their sorrows with great devotion in front of the Theiyas, and Theiyam suggests solutions for the devotees’ sorrows. Theiyam is practiced in Tulu land by traditional ritual communities who have safeguarded this sacred art for generations.',
+      body: 'In Tulunadu, Theyyam is also known as Satyam (Truth). Theyya worship in Tulunadu is Satyopasana. Kumbala Nadi is addressed as Satya Seema. Tuluvars share their sorrows with great devotion in front of the Theyyas, and Theyyam suggests solutions for the devotees’ sorrows. Theyyam is practiced in Tulu land by traditional ritual communities who have safeguarded this sacred art for generations.',
     },
     {
       id: 'forms',
       shortTitle: 'Ceremonial Forms',
       heading: 'Forms & Ceremonial Traditions',
-      body: 'Theiyam in Tulu Nadu is performed in many ways, carrying names such as Nemam, Kolam, Pantal Bali, Bandiyatra, Maima, Othekola, Ganda, and Mechijalatta. The stories of Tuluveeran and Vishnumurthy are closely connected to Tulu land.',
+      body: 'Theyyam in Tulu Nadu is performed in many ways, carrying names such as Nemam, Kolam, Pantal Bali, Bandiyatra, Maima, Othekola, Ganda, and Mechijalatta. The stories of Tuluveeran and Vishnumurthy are closely connected to Tulu land.',
     },
     {
       id: 'ceremonies',
       shortTitle: 'Sacred Ceremonies',
       heading: 'Ritual Ceremonies of Tulu Nadu',
-      body: 'Nemam is the Theiyattam held at village or community shrines on fixed dates of the year. Pantal Bali is a ritual offering conducted in the middle of the field. Ganda, Othekolam, and Jalatta are cherished forms of worship across the region. Ullalathi Theiyattam is known as Mechi, Bandiyatra is the ceremony of drawing the ritual through the fields in the name of Bandi (vehicle), and Maima refers to the kolam ritual of Jatadhari.',
+      body: 'Nemam is the Theyyattam held at village or community shrines on fixed dates of the year. Pantal Bali is a ritual offering conducted in the middle of the field. Ganda, Othekolam, and Jalatta are cherished forms of worship across the region. Ullalathi Theyyattam is known as Mechi, Bandiyatra is the ceremony of drawing the ritual through the fields in the name of Bandi (vehicle), and Maima refers to the kolam ritual of Jatadhari.',
     },
   ],
   sharedDeities: [
@@ -310,5 +310,5 @@ export const ABOUT_THEYYAM_ARTICLE = {
     'Tuluveeran & Vishnumurthy',
   ],
   closingNote:
-    'Although there are slight differences in name and form across shrines, these Theiyams of the Tulu region are rooted in the same sacred concept.',
+    'Although there are slight differences in name and form across shrines, these Theyyams of the Tulu region are rooted in the same sacred concept.',
 };

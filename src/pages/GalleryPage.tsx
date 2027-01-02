@@ -10,8 +10,8 @@ export function GalleryPage() {
   return (
     <>
       <PageMeta
-        title="Main Theiyams — Raghava Rama"
-        description="Main Theiyams of Tulunadu — Koragaje, Panjuruli, Kallurti, Komaraya, and Pethalan."
+        title="Main Theyyams — Raghava Rama"
+        description="Main Theyyams of Tulunadu — Koragaje, Panjuruli, Kallurti, Komaraya, and Pethalan."
       />
 
       {/* Compact Header */}
@@ -21,7 +21,7 @@ export function GalleryPage() {
             Gallery · Tulunadu
           </p>
           <h1 className="font-ornate text-4xl sm:text-5xl text-[#FDF4E7] leading-tight">
-            Main Theiyams
+            Main Theyyams
           </h1>
         </div>
       </section>
